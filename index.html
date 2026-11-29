@@ -8,12 +8,12 @@
 <meta property="og:title" content="Tristan Joos – Technologie, Bildung & Menschen">
 <meta property="og:description" content="Beratung zu digitalen Lösungen, IT-Schulungen, KI und Web – mit Lehramtshintergrund.">
 <meta property="og:type" content="profile">
-<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="fonts.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:image" content="og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2433C9">
-<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tristan Joos","jobTitle":"Beratung digitale Lösungen · IT-Schulung · KI","address":{"@type":"PostalAddress","addressLocality":"Stuttgart","addressCountry":"DE"},"email":"mailto:tristan.joos@gmail.com","sameAs":["https://www.linkedin.com/in/tristan-joos-a29471302"],"alumniOf":"Pädagogische Hochschule Ludwigsburg","knowsLanguage":["de","en","fr"]}</script>
 <style>
 /* VOICE: confident, warm, precise – someone who translates technology for people.
@@ -499,7 +499,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 /* ============ CONTENT – edit here ============ */
 const CONFIG={showAssetTags:true,email:"tristan.joos@gmail.com",linkedin:"https://www.linkedin.com/in/tristan-joos-a29471302"};
 /* Higgsfield assets: set src (data: URI or relative file path) once generated; type "video" or "image". */
-const ASSETS={H1:{src:"assets/h1.webp",type:"image"},A1:{src:"assets/a1.webp",type:"image"},P1:{src:"assets/p1.webp",type:"image"},P2:{src:"assets/p2.webp",type:"image"},P3:{src:"assets/p3.webp",type:"image"},P4:{src:"assets/p4.webp",type:"image"},P5:{src:"assets/p5.webp",type:"image"},T1:{src:"assets/t1.webp",type:"image"},C1:{src:"assets/c1.webp",type:"image"}};
+const ASSETS={H1:{src:"h1.webp",type:"image"},A1:{src:"a1.webp",type:"image"},P1:{src:"p1.webp",type:"image"},P2:{src:"p2.webp",type:"image"},P3:{src:"p3.webp",type:"image"},P4:{src:"p4.webp",type:"image"},P5:{src:"p5.webp",type:"image"},T1:{src:"t1.webp",type:"image"},C1:{src:"c1.webp",type:"image"}};
 
 const T={
 de:{nAbout:"Über mich",nCv:"Werdegang",nProj:"Projekte",nPg:"Playground",nContact:"Kontakt",kicker:"M.Ed. Informatik · M.Ed. Deutsch & Sport · Stuttgart",
@@ -709,7 +709,7 @@ function renderSkills(){$("#skills").innerHTML=SKILLS.map(g=>`<div><h3>${esc(L(g
 
 /* ============ CV PDF ============ */
 let jsPDFp=null;
-function loadJsPDF(){if(window.jspdf)return Promise.resolve();if(jsPDFp)return jsPDFp;jsPDFp=new Promise((res,rej)=>{const s=document.createElement("script");s.src="vendor/jspdf.umd.min.js";s.onload=res;s.onerror=()=>{jsPDFp=null;rej(new Error("load"))};document.head.appendChild(s)});return jsPDFp}
+function loadJsPDF(){if(window.jspdf)return Promise.resolve();if(jsPDFp)return jsPDFp;jsPDFp=new Promise((res,rej)=>{const s=document.createElement("script");s.src="jspdf.umd.min.js";s.onload=res;s.onerror=()=>{jsPDFp=null;rej(new Error("load"))};document.head.appendChild(s)});return jsPDFp}
 function buildPDF(){
   const {jsPDF}=window.jspdf;const d=new jsPDF({unit:"mm",format:"a4"});const M=18,Wd=210-2*M;let y=22;
   const blue=[36,51,201],red=[217,43,34],ink=[17,19,26],mute=[85,90,104];
