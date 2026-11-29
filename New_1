@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seite nicht gefunden – Tristan Joos</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/legal.css">
+</head>
+<body>
+<header><a href="/" class="back">← Zurück zur Startseite</a></header>
+<main><h1>Diese Seite gibt es nicht.</h1><p>Vielleicht hilft der Weg zurück zur <a href="/">Startseite</a>.</p></main>
+<footer><a href="/">Startseite</a> · <a href="/datenschutz.html">Datenschutz</a></footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutz – Tristan Joos</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<header><a href="index.html" class="back">← Zurück zur Startseite</a></header>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="lead">Diese Website ist eine persönliche Portfolio-Seite. Sie setzt keine Cookies, nutzt kein Tracking und keine Analyse-Werkzeuge und lädt keine Inhalte von Drittanbietern nach.</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Tristan Joos, Stuttgart<br>E-Mail: <a href="mailto:tristan.joos@gmail.com">tristan.joos@gmail.com</a><br>Die Anschrift finden Sie im <a href="impressum.html">Impressum</a>.</p>
+
+<h2>2. Hosting und Server-Logfiles</h2>
+<p>Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Seite verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Informationen zu Browser und Betriebssystem. Das ist erforderlich, um die Website auszuliefern und ihre Sicherheit zu gewährleisten.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in der sicheren und stabilen Bereitstellung der Website. Für Übermittlungen in die USA stützt sich GitHub nach eigenen Angaben auf das EU-US Data Privacy Framework. Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>.</p>
+
+<h2>3. Schriftarten und Programmbibliotheken</h2>
+<p>Alle Schriften und Programmbibliotheken liegen auf demselben Server wie die Website. Beim Laden werden keine Daten an Google oder andere Anbieter übertragen.</p>
+
+<h2>4. Speicherung der Spracheinstellung</h2>
+<p>Wenn Sie die Sprache zwischen Deutsch und Englisch umschalten, wird Ihre Auswahl im lokalen Speicher Ihres Browsers (localStorage) abgelegt. Diese Information verlässt Ihr Gerät nicht und wird nur genutzt, um die von Ihnen gewählte Sprache beim nächsten Besuch anzuzeigen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG. Sie können den Eintrag jederzeit über die Einstellungen Ihres Browsers löschen.</p>
+
+<h2>5. Interaktive Demos</h2>
+<p>Die Demos im Bereich „Playground“ laufen vollständig in Ihrem Browser. Das gilt auch für den Assistenten „Frag meinen Lebenslauf“: Er arbeitet auf dieser Website regelbasiert. Ihre Eingaben werden nicht gespeichert und nicht an einen Server oder ein KI-Modell gesendet. Auch das Lebenslauf-PDF wird direkt in Ihrem Browser erzeugt.</p>
+
+<h2>6. Kontakt per E-Mail</h2>
+<p>Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Angaben, um Ihre Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn Ihre Anfrage auf ein Arbeits- oder Vertragsverhältnis zielt, sonst Art. 6 Abs. 1 lit. f DSGVO. Ich lösche die Daten, sobald sie für diesen Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+<h2>7. Externe Links</h2>
+<p>Diese Website verlinkt auf mein Profil bei LinkedIn. Erst wenn Sie den Link anklicken, werden Daten an LinkedIn übertragen. Dafür gilt die Datenschutzerklärung von LinkedIn.</p>
+
+<h2>8. Ihre Rechte</h2>
+<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen eine Verarbeitung auf Grundlage berechtigter Interessen (Art. 21). Wenden Sie sich dazu einfach per E-Mail an mich.</p>
+<p>Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg.</p>
+
+<p class="mute">Stand: November 2026</p>
+</main>
+<footer><a href="index.html">Startseite</a> · <a href="impressum.html">Impressum</a></footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impressum – Tristan Joos</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<header><a href="index.html" class="back">← Zurück zur Startseite</a></header>
+<main>
+<h1>Impressum</h1>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Tristan Joos<br>
+Stuttgart Ost<br>
+70190 Stuttgart</p>
+<h2>Kontakt</h2>
+<p>E-Mail: <a href="mailto:tristan.joos@gmail.com">tristan.joos@gmail.com</a></p>
+<h2>Haftung für Links</h2>
+<p>Diese Website enthält Links zu externen Websites Dritter (zum Beispiel LinkedIn). Auf deren Inhalte habe ich keinen Einfluss. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter verantwortlich. Bei Bekanntwerden von Rechtsverletzungen entferne ich solche Links umgehend.</p>
+<h2>Bildnachweis</h2>
+<p>Die Bilder auf dieser Website wurden mit KI-Werkzeugen (Higgsfield, Canva) für diese Seite erzeugt.</p>
+</main>
+<footer><a href="index.html">Startseite</a> · <a href="datenschutz.html">Datenschutz</a></footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tristan Joos – Technologie, Bildung & Menschen</title>
+<meta name="description" content="Tristan Joos – M.Ed. Informatik und M.Ed. Deutsch & Sport. Beratung zu digitalen Lösungen, IT-Schulungen, KI-Beratung und Web-Entwicklung. Stuttgart.">
+<meta property="og:title" content="Tristan Joos – Technologie, Bildung & Menschen">
+<meta property="og:description" content="Beratung zu digitalen Lösungen, IT-Schulungen, KI und Web – mit Lehramtshintergrund.">
+<meta property="og:type" content="profile">
+<link rel="stylesheet" href="fonts.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2433C9">
+<link rel="preload" href="instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tristan Joos","jobTitle":"Beratung digitale Lösungen · IT-Schulung · KI","address":{"@type":"PostalAddress","addressLocality":"Stuttgart","addressCountry":"DE"},"email":"mailto:tristan.joos@gmail.com","sameAs":["https://www.linkedin.com/in/tristan-joos-a29471302"],"alumniOf":"Pädagogische Hochschule Ludwigsburg","knowsLanguage":["de","en","fr"]}</script>
+<style>
+/* VOICE: confident, warm, precise – someone who translates technology for people.
+   IDEA: a German school exercise book (Karopapier, red margin line, Königsblau ink, red correction pen) that turns into an interface.
+   PICTURE: hero = the squared paper itself, warping under the pointer, with a live network linking Technologie · Bildung · Menschen.
+   COLOUR and TYPE: paper white + ink, Königsblau as support, Rotstift red as the one sharp accent; Instrument Serif display, Inter Tight text, Caveat only for margin notes.
+   LAYOUT: notebook pages with a margin column for notes; a dark "night lab" band for the playground; content max 1240px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F6F6F2,#0B0E1A);--bg2:light-dark(#ECEDE6,#121629);--ink:light-dark(#11131A,#E9EAF2);--mute:light-dark(#555A68,#A0A5BC);
+--blue:light-dark(#2433C9,#8794FF);--red:light-dark(#D92B22,#FF6B5E);--grid:light-dark(rgba(36,51,201,.09),rgba(135,148,255,.08));
+--line:light-dark(#D6D7CE,#262B45);--card:light-dark(#FFFFFF,#141933);
+--pg:#0A0D1A;--pg2:#12162B;--pgink:#E7E9F5;--pgmute:#9298B4;--pgline:#262C4A;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;--hand:"Caveat","Comic Sans MS",cursive;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2.5px solid var(--red);outline-offset:3px;border-radius:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,120px) max(5vw,18px);position:relative}
+.karo{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
+h1,h2,h3{font-weight:400;margin:0;text-wrap:balance}
+h2{font:400 clamp(36px,5vw,56px)/1.04 var(--serif);letter-spacing:-.01em}
+h3{font:600 20px/1.25 var(--sans)}
+p{margin:0 0 1em;max-width:66ch}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--ink)}
+.mute{color:var(--mute)}
+.note{font:700 22px/1.15 var(--hand);color:var(--red);transform:rotate(-2deg);display:inline-block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;text-decoration:none;font-weight:600;transition:background .2s,color .2s,transform .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.scrolled{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:64px;padding:0 max(5vw,18px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em;margin-right:auto}
+.logo i{width:22px;height:22px;background:var(--blue);display:grid;place-items:center;color:#fff;font:400 15px/1 var(--serif);font-style:normal;border-radius:3px}
+.links{display:flex;gap:4px}
+.links a{text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:500;font-size:15px}
+.links a:hover,.links a.on{background:var(--bg2)}
+.lang{border:1.5px solid var(--line);background:transparent;border-radius:999px;min-height:40px;padding:0 6px;display:flex;align-items:center;gap:2px;font-size:13px;font-weight:600}
+.lang span{padding:4px 8px;border-radius:999px}
+.lang span.on{background:var(--ink);color:var(--bg)}
+.menu{display:none;border:0;background:transparent;width:44px;height:44px}
+@media(max-width:860px){.links{position:fixed;inset:64px 0 auto 0;flex-direction:column;background:var(--bg);padding:12px max(5vw,18px) 22px;box-shadow:0 12px 24px rgba(0,0,0,.08);display:none}.links.open{display:flex}.links a{font-size:18px;padding:12px}.menu{display:grid;place-items:center}}
+/* hero */
+.hero{min-height:min(100svh,940px);display:grid;align-items:end;padding:110px max(5vw,18px) clamp(40px,6vw,80px);position:relative;overflow:hidden}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .frame{position:absolute;right:max(5vw,18px);top:112px;bottom:clamp(40px,7vw,96px);width:min(42vw,580px);border-radius:4px;overflow:hidden}
+.hero-in{position:relative;z-index:2;max-width:1240px;width:100%;margin:0 auto;pointer-events:none}
+.hero-in>*{pointer-events:auto}
+.hero h1{font:400 clamp(48px,8.6vw,124px)/.95 var(--serif);letter-spacing:-.02em;max-width:11ch}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 em{font-style:italic;color:var(--blue)}
+@keyframes up{to{transform:none}}
+.kicker{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:22px;font-size:15px}
+.kicker b{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px color-mix(in srgb,var(--red) 20%,transparent)}
+.hero .sub{margin:26px 0 30px;max-width:54ch;font-size:clamp(17px,1.5vw,20px)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.scrollhint{position:absolute;right:max(5vw,18px);bottom:34px;z-index:2;font:700 22px var(--hand);color:var(--red);display:flex;align-items:center;gap:8px}
+@media(max-width:860px){.hero{align-items:end;padding-top:46vh}.hero .frame{left:max(5vw,18px);right:auto;top:84px;width:calc(100% - 2*max(5vw,18px));aspect-ratio:auto;height:34vh}.scrollhint{display:none}.hero h1{max-width:none}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:26px 22px 26px 0;border-right:1px solid var(--line)}
+.stat+.stat{padding-left:22px}.stat:last-child{border-right:0}
+.stat strong{display:block;font:400 clamp(44px,5vw,68px)/1 var(--serif);color:var(--blue)}
+.stat span{font-size:14.5px;color:var(--mute);display:block;margin-top:8px;max-width:22ch}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border-right:0}.stat:nth-child(3){padding-left:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* notebook layout */
+.page{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 clamp(24px,4vw,64px)}
+.page>.margin{border-right:2px solid color-mix(in srgb,var(--red) 55%,transparent);padding-right:22px;padding-top:8px}
+.page>.margin .num{font:400 15px var(--sans);color:var(--mute)}
+.page>.margin .note{margin-top:14px}
+@media(max-width:860px){.page{grid-template-columns:minmax(0,1fr)}.page>.margin{border-right:0;border-left:2px solid color-mix(in srgb,var(--red) 55%,transparent);padding:0 0 0 14px;margin-bottom:22px}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start;margin-top:34px}
+.chapters{display:grid;gap:0;margin-top:30px}
+.chap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.chap h3{font:italic 400 28px/1.1 var(--serif);color:var(--blue)}
+.chap p{margin:0;color:var(--mute)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.chap{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* asset placeholders */
+.asset{position:relative;overflow:hidden;background:var(--pg);isolation:isolate}
+.asset>.art{position:absolute;inset:-20%;background:radial-gradient(40% 45% at 30% 35%,rgba(36,51,201,.95),transparent 70%),radial-gradient(30% 35% at 72% 62%,rgba(217,43,34,.85),transparent 70%),radial-gradient(45% 40% at 60% 20%,rgba(135,148,255,.55),transparent 70%),#0A0D1A;filter:blur(8px) saturate(1.15);animation:drift 18s ease-in-out infinite alternate}
+.asset>.art::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:26px 26px}
+.asset.v2>.art{background:radial-gradient(40% 40% at 70% 30%,rgba(217,43,34,.9),transparent 70%),radial-gradient(50% 50% at 25% 70%,rgba(36,51,201,.95),transparent 70%),#0A0D1A}
+.asset.v3>.art{background:conic-gradient(from 200deg at 50% 60%,#2433C9,#0A0D1A 30%,#8794FF 55%,#0A0D1A 75%,#D92B22)}
+.asset.v4>.art{background:radial-gradient(35% 50% at 50% 50%,rgba(135,148,255,.9),transparent 70%),repeating-linear-gradient(115deg,#0A0D1A 0 22px,#12162B 22px 44px)}
+.asset>video,.asset>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.asset .tag{position:absolute;left:10px;bottom:10px;z-index:2;font:500 11.5px/1.3 var(--mono);color:#fff;background:rgba(10,13,26,.7);padding:5px 8px;border-radius:3px;backdrop-filter:blur(4px)}
+.asset.filled .tag{display:none}
+.asset.filled>.art{display:none}
+.asset.filled:not(.frame)>img{animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+
+/* motion layers (code-driven, replace video loops) */
+.fxc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.mov{position:absolute;inset:0;z-index:1;will-change:transform}
+.mov>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:no-preference){
+  .hero .frame.filled>img{filter:url(#ink);transform:scale(1.035)}
+  .mov{animation:glide 9s ease-in-out infinite alternate}
+}
+@keyframes glide{from{transform:scale(1.09) translate(-1.6%,1.4%) rotate(-.7deg)}to{transform:scale(1.09) translate(1.6%,-1.4%) rotate(.7deg)}}
+@keyframes drift{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(4%,-3%) rotate(6deg)}}
+/* cv */
+.cvtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:30px 0 8px}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;min-height:40px;padding:0 16px;border-radius:999px;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cvtools .btn{margin-left:auto}
+@media(max-width:600px){.cvtools .btn{margin-left:0}}
+.dlmsg{font-size:14px;color:var(--mute);min-height:1.4em}
+.tl{list-style:none;margin:18px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:150px;top:0;bottom:0;width:1.5px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);position:relative}
+.tl li[hidden]{display:none}
+.tl .when{padding:22px 24px 0 0;font-size:14px;font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl .body{padding:14px 0 14px 30px;position:relative}
+.tl .body::before{content:"";position:absolute;left:-6px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2.5px solid var(--blue)}
+.tl li.edu .body::before{border-color:var(--red)}
+.tl li.vol .body::before{border-color:var(--mute)}
+.tl details{border-bottom:1px solid var(--line);padding-bottom:12px}
+.tl summary{list-style:none;cursor:pointer;padding:8px 40px 4px 0;position:relative}
+.tl summary::-webkit-details-marker{display:none}
+.tl summary::after{content:"+";position:absolute;right:4px;top:6px;font:300 26px/1 var(--sans);color:var(--blue);transition:transform .25s}
+.tl details[open] summary::after{transform:rotate(45deg)}
+.tl summary h3{font-size:19px}
+.tl summary .org{color:var(--mute);font-size:15px;margin-top:2px}
+.tl ul{margin:10px 0 4px;padding-left:18px}
+.tl ul li{display:list-item;margin:4px 0}
+.tl .chips{margin-top:10px}
+@media(max-width:700px){.tl::before{left:6px}.tl li{grid-template-columns:minmax(0,1fr)}.tl .when{padding:16px 0 0 30px}.tl .body{padding-top:2px}.tl .body::before{left:0;top:-14px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg2);white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border-top:1.5px solid var(--ink)}
+.skills>div{padding:22px 22px 8px 0}
+.skills>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.skills h3{font-size:15px;color:var(--mute);font-weight:600;margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0}
+.skills li{padding:6px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
+.skills li small{color:var(--mute);font-size:13.5px;white-space:nowrap}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.skills>div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}.skills>div,.skills>div+div{padding-left:0;border-left:0}}
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(16px,2vw,26px);margin-top:40px}
+.proj{grid-column:span 2;display:flex;flex-direction:column;text-align:left;border:0;padding:0;background:transparent}
+.proj:nth-child(1),.proj:nth-child(2){grid-column:span 3}
+.proj .asset{aspect-ratio:16/10;border-radius:4px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.proj:hover .asset{transform:translateY(-4px)}
+.proj .meta{padding:14px 2px 0}
+.proj .kind{font-size:13.5px;color:var(--mute);font-weight:600}
+.proj h3{margin:4px 0 8px;font:400 28px/1.08 var(--serif)}
+.proj p{color:var(--mute);font-size:15.5px;margin-bottom:10px}
+.proj .more{font-weight:600;color:var(--blue);display:inline-flex;gap:6px;align-items:center}
+.proj.ph .asset>.art{filter:grayscale(1) blur(8px);opacity:.5}
+@media(max-width:900px){.proj,.proj:nth-child(1),.proj:nth-child(2){grid-column:span 3}}
+@media(max-width:600px){.proj,.proj:nth-child(1),.proj:nth-child(2){grid-column:span 6}}
+dialog{border:0;padding:0;max-width:min(760px,94vw);width:100%;background:var(--bg);color:var(--ink);border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,13,26,.6);backdrop-filter:blur(3px)}
+dialog .asset{aspect-ratio:16/8}
+dialog .dbody{padding:26px clamp(20px,4vw,36px) 30px}
+dialog h3{font:400 38px/1.05 var(--serif);margin:4px 0 14px}
+dialog dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 16px;margin:18px 0 0;font-size:15px}
+dialog dt{color:var(--mute);font-weight:600}dialog dd{margin:0}
+.x{position:absolute;right:12px;top:12px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(10,13,26,.75);color:#fff;font-size:22px}
+/* transition band */
+.tband{height:clamp(220px,32vw,420px);border-radius:0}
+/* playground */
+.pg{background:var(--pg);color:var(--pgink)}
+.pg h2{color:#fff}
+.pg .mute{color:var(--pgmute)}
+.pg .page>.margin{border-color:rgba(255,107,94,.55)}
+.pg .page>.margin .num{color:var(--pgmute)}
+.pg .note{color:#FF6B5E}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:34px 0 0;border-bottom:1px solid var(--pgline);padding-bottom:12px}
+.tabs button{border:1px solid var(--pgline);background:transparent;color:var(--pgink);min-height:44px;padding:0 16px;border-radius:999px;font-weight:600;font-size:15px}
+.tabs button[aria-selected=true]{background:#fff;color:var(--pg);border-color:#fff}
+.panel{padding-top:26px}
+.panel[hidden]{display:none}
+.phead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:baseline;margin-bottom:18px}
+.phead h3{font:400 32px/1.1 var(--serif);color:#fff}
+.phead p{margin:0;color:var(--pgmute);max-width:60ch}
+.stage{background:var(--pg2);border:1px solid var(--pgline);border-radius:6px;position:relative}
+.fig{position:relative;min-height:440px}.fig>canvas,.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.hint{position:absolute;left:16px;bottom:14px;font-size:13.5px;color:var(--pgmute);pointer-events:none}
+.netinfo{position:absolute;right:16px;top:14px;font:500 13px var(--mono);color:#fff;max-width:60%;text-align:right}
+/* chat */
+.chat{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:520px}
+.chat .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--pgline);font-size:14px}
+.mode{display:flex;align-items:center;gap:8px;color:var(--pgmute)}
+.mode i{width:8px;height:8px;border-radius:50%;background:#FFB020}
+.mode.live i{background:#3DDC97}
+.log{overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:78%;padding:10px 14px;border-radius:14px;line-height:1.5;font-size:15.5px;white-space:pre-wrap}
+.msg.u{align-self:flex-end;background:#2433C9;color:#fff;border-bottom-right-radius:4px}
+.msg.a{align-self:flex-start;background:#1B2040;border-bottom-left-radius:4px}
+.msg.a.typing::after{content:"▍";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.sugs{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 10px}
+.sugs button{border:1px solid var(--pgline);background:transparent;color:var(--pgink);border-radius:999px;min-height:36px;padding:0 12px;font-size:13.5px}
+.chat form{display:flex;gap:8px;padding:12px 16px 16px;border-top:1px solid var(--pgline)}
+.chat input{flex:1;min-height:46px;border-radius:999px;border:1px solid var(--pgline);background:var(--pg);color:#fff;padding:0 18px;font:16px var(--sans)}
+.chat form button{min-height:46px;border-radius:999px;border:0;background:#fff;color:var(--pg);font-weight:700;padding:0 20px}
+@media(max-width:600px){.msg{max-width:92%}}
+/* dashboard */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--pgline)}
+.kpi{padding:18px 18px}
+.kpi+.kpi{border-left:1px solid var(--pgline)}
+.kpi span{font-size:13.5px;color:var(--pgmute);display:block}
+.kpi strong{font:400 40px/1.05 var(--serif);color:#fff;font-variant-numeric:tabular-nums}
+.kpi small{display:block;font-size:13px;color:var(--pgmute)}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0}.kpi:nth-child(-n+2){border-bottom:1px solid var(--pgline)}}
+.dash{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.dash>div{padding:18px}
+.dash>div+div{border-left:1px solid var(--pgline)}
+@media(max-width:860px){.dash{grid-template-columns:minmax(0,1fr)}.dash>div+div{border-left:0;border-top:1px solid var(--pgline)}}
+.dash h4{margin:0 0 10px;font-size:15px;font-weight:600}
+#lineFig{min-height:280px}
+.bars{display:grid;gap:4px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px;align-items:center;border:0;background:transparent;color:var(--pgink);text-align:left;padding:6px 6px;border-radius:4px;min-height:44px}
+.bar:hover{background:#1B2040}
+.bar[aria-pressed=true]{background:#1B2040;outline:1px solid #8794FF}
+.bar .lbl{font-size:14px;display:block;margin-bottom:5px}
+.bar .trk{height:8px;background:#1B2040;border-radius:4px;overflow:hidden;display:block}
+.bar .fill{display:block;height:100%;background:#8794FF;border-radius:4px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.bar[aria-pressed=true] .fill{background:#FF6B5E}
+.bar b{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.sample{font-size:13px;color:var(--pgmute);margin-top:10px}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#0A0D1A;font-size:13px;padding:6px 9px;border-radius:4px;white-space:nowrap;transform:translate(-50%,-120%);opacity:0;transition:opacity .15s}
+/* quiz */
+.quiz{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.quiz>div{padding:22px}
+.quiz>div+div{border-left:1px solid var(--pgline)}
+@media(max-width:860px){.quiz{grid-template-columns:minmax(0,1fr)}.quiz>div+div{border-left:0;border-top:1px solid var(--pgline)}}
+.mail{background:#F6F6F2;color:#11131A;border-radius:6px;padding:18px 20px;font-size:15.5px}
+.mail .from{font-size:13.5px;color:#555A68;border-bottom:1px solid #D6D7CE;padding-bottom:10px;margin-bottom:12px}
+.mail .from b{color:#11131A}
+.mail .subj{font-weight:700;margin-bottom:8px}
+.mail mark{background:transparent;color:inherit;transition:background .3s}
+.mail.reveal mark{background:#FFD4CF;box-shadow:0 0 0 2px #FFD4CF;border-radius:2px}
+.qbtns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.qbtns button{flex:1;min-height:48px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;font-weight:700}
+.qbtns button:hover:not(:disabled){background:#fff;color:var(--pg)}
+.qbtns button:disabled{opacity:.4;cursor:default}
+.prog{display:flex;gap:6px;margin-bottom:14px}
+.prog i{flex:1;height:5px;border-radius:3px;background:var(--pgline)}
+.prog i.ok{background:#3DDC97}.prog i.no{background:#FF6B5E}.prog i.cur{background:#8794FF}
+.verdict{font:400 30px/1.1 var(--serif);color:#fff;margin:6px 0 10px}
+.feedback ul{padding-left:18px;margin:8px 0 16px;color:var(--pgink)}
+.feedback .btn{border-color:#fff;color:#fff}
+.feedback .btn:hover{background:#fff;color:var(--pg)}
+/* jargon */
+.jargon{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);min-height:420px}
+.terms{border-right:1px solid var(--pgline);padding:12px;display:flex;flex-direction:column;gap:4px}
+.terms button{border:0;background:transparent;color:var(--pgink);text-align:left;min-height:44px;padding:8px 12px;border-radius:4px;font-weight:600;font-size:15px}
+.terms button[aria-pressed=true]{background:#fff;color:var(--pg)}
+.out{padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.out .from{font:500 14px var(--mono);color:var(--pgmute);margin-bottom:14px}
+.out .to{font:400 clamp(28px,3.6vw,46px)/1.12 var(--serif);color:#fff;min-height:3.4em}
+.out .to .g{color:#8794FF}
+@media(max-width:760px){.jargon{grid-template-columns:minmax(0,1fr)}.terms{border-right:0;border-bottom:1px solid var(--pgline);flex-direction:row;overflow-x:auto}.terms button{flex:none}}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;margin-top:24px}
+.mailbig{font:400 clamp(26px,3.9vw,54px)/1.1 var(--serif);text-decoration:none;overflow-wrap:anywhere;display:inline-block;background:linear-gradient(var(--red),var(--red)) 0 100%/0 3px no-repeat;transition:background-size .4s}
+.mailbig:hover{background-size:100% 3px}
+.crow{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.clist{list-style:none;padding:0;margin:30px 0 0;border-top:1px solid var(--line)}
+.clist li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.clist span{color:var(--mute);font-weight:600;font-size:14.5px}
+.contact .asset{aspect-ratio:1;border-radius:4px}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}.contact .asset{aspect-ratio:16/10}}
+footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+/* qr */
+.qrbtn{border:1.5px solid var(--line);background:transparent;border-radius:999px;width:40px;height:40px;display:grid;place-items:center}
+.qrbtn svg{width:18px;height:18px}
+.qrcard{display:flex;gap:20px;align-items:center;margin-top:26px;padding:18px;border:1px solid var(--line);border-radius:6px;background:var(--card);flex-wrap:wrap}
+.qrcard .code{width:112px;color:#11131A;background:#fff;padding:8px;border-radius:4px;flex:none}
+.qrcard p{margin:0 0 10px;color:var(--mute);font-size:15px;max-width:30ch}
+#qrDlg{max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;border-radius:0;background:#F6F6F2;color:#11131A}
+#qrDlg .qwrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center}
+#qrDlg .big{width:min(78vw,62dvh,520px);color:#11131A;background:#fff;padding:clamp(14px,3vw,28px);border-radius:8px;box-shadow:0 20px 60px rgba(17,19,26,.12)}
+#qrDlg h3{font:400 clamp(34px,6vw,56px)/1 var(--serif);margin:0}
+#qrDlg .url{font-weight:600;color:#2433C9;font-size:clamp(16px,2.4vw,22px)}
+#qrDlg .x{background:#11131A}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .w>span{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.007 0.011" numOctaves="2" seed="4"><animate attributeName="baseFrequency" dur="20s" values="0.007 0.011;0.010 0.008;0.007 0.011" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<a class="sr" href="#main">Zum Inhalt springen</a>
+<header id="hdr">
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a class="logo" href="#top"><i>T</i>Tristan Joos</a>
+    <div class="links" id="links">
+      <a href="#about" data-i="nAbout">Über mich</a>
+      <a href="#cv" data-i="nCv">Werdegang</a>
+      <a href="#projects" data-i="nProj">Projekte</a>
+      <a href="#playground" data-i="nPg">Playground</a>
+      <a href="#contact" data-i="nContact">Kontakt</a>
+    </div>
+    <button class="qrbtn" id="qrBtn" aria-label="QR-Code zeigen" title="QR-Code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3M21 14v7h-4M14 18v3"/></svg></button>
+    <button class="lang" id="langBtn" aria-label="Sprache wechseln / switch language"><span data-l="de">DE</span><span data-l="en">EN</span></button>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links" aria-label="Menü"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero karo" id="top">
+  <div class="frame asset" data-asset="H1"><div class="art"></div><span class="tag">Higgsfield H1 · Hero-Loop 4:5 · mobil 16:9 · Platzhalter</span></div>
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="kicker"><b></b><span data-i="kicker">M.Ed. Informatik · M.Ed. Deutsch & Sport · Stuttgart</span></div>
+    <h1 id="heroTitle"></h1>
+    <p class="sub" data-i="heroSub">Ich berate zu digitalen Lösungen, schule Menschen im Umgang mit IT und KI – und baue Werkzeuge, wenn es keine passenden gibt.</p>
+    <div class="ctas">
+      <a class="btn solid" href="#cv"><span data-i="ctaCv">Lebenslauf ansehen</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn" href="#playground" data-i="ctaPg">Zum Playground</a>
+      <a class="btn" href="#contact" data-i="ctaContact">Kontakt</a>
+    </div>
+  </div>
+  <div class="scrollhint" aria-hidden="true"><span data-i="drag">bewege die Maus übers Papier</span> ↙</div>
+</section>
+
+<section class="band" aria-label="Kennzahlen">
+  <div class="wrap stats rv" id="stats">
+    <div class="stat"><strong data-count="2">0</strong><span data-i="s1">Master-of-Education-Abschlüsse</span></div>
+    <div class="stat"><strong data-count="30" data-pre="~">0</strong><span data-i="s2">Help-Desk-Anfragen pro Woche im Ticketsystem</span></div>
+    <div class="stat"><strong data-count="3">0</strong><span data-i="s3">Semester ICDL-Seminar, selbst konzipiert</span></div>
+    <div class="stat"><strong data-count="15" data-pre="~">0</strong><span data-i="s4">Teilnehmende pro Seminardurchgang</span></div>
+  </div>
+</section>
+
+<section class="band karo" id="about">
+  <div class="wrap page">
+    <aside class="margin rv"><div class="num" data-i="m1">Über mich</div><div class="note" data-i="n1">Technik erklären ist auch Technik.</div></aside>
+    <div>
+      <h2 class="rv" data-i="aboutH">Zwischen Code und Klassenzimmer</h2>
+      <div class="about">
+        <div class="rv">
+          <p class="lead" data-i="aboutLead">Mein Weg führt durch zwei Welten. Im Studium mit Schwerpunkt Informatik habe ich gelernt, wie Software, Datenbanken und Datenanalyse funktionieren. Im Lehramt Deutsch und Sport habe ich gelernt, wie Menschen lernen – und woran Erklärungen scheitern.</p>
+          <p class="mute" data-i="aboutP">An der PH Ludwigsburg kam beides zusammen: Ich habe Beschäftigte im Help-Desk unterstützt, ein ICDL-Seminar zu Office, IT-Sicherheit und DSGVO aufgebaut und Studierende wie Lehrende zu bwGPT beraten. Dabei hat sich gezeigt, wo meine Stärke liegt: Anforderungen verschiedener Nutzergruppen verstehen, Lösungen finden und sie so vermitteln, dass sie im Alltag ankommen.</p>
+          <div class="chapters" id="chapters"></div>
+        </div>
+        <div class="asset v2 rv" data-asset="A1" style="aspect-ratio:4/5;border-radius:4px"><div class="art"></div><span class="tag">Higgsfield A1 · Kreide → Netzwerk 4:5 · Platzhalter</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cv">
+  <div class="wrap page">
+    <aside class="margin rv"><div class="num" data-i="m2">Werdegang</div><div class="note" data-i="n2">Klick auf einen Eintrag für Details</div></aside>
+    <div>
+      <h2 class="rv" data-i="cvH">Lebenslauf, interaktiv</h2>
+      <div class="cvtools rv">
+        <div class="seg" role="group" aria-label="Filter">
+          <button aria-pressed="true" data-f="all" data-i="fAll">Alles</button>
+          <button aria-pressed="false" data-f="work" data-i="fWork">Beruf</button>
+          <button aria-pressed="false" data-f="edu" data-i="fEdu">Ausbildung</button>
+          <button aria-pressed="false" data-f="vol" data-i="fVol">Ehrenamt</button>
+        </div>
+        <button class="btn solid" id="dlBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg><span data-i="dl">Lebenslauf als PDF</span></button>
+      </div>
+      <div class="dlmsg" id="dlMsg" role="status" aria-live="polite"></div>
+      <ol class="tl" id="timeline"></ol>
+      <div class="skills rv" id="skills"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band karo" id="projects">
+  <div class="wrap page">
+    <aside class="margin rv"><div class="num" data-i="m3">Projekte</div><div class="note" data-i="n3">Wird laufend ergänzt</div></aside>
+    <div>
+      <h2 class="rv" data-i="projH">Ausgewählte Arbeiten</h2>
+      <p class="lead rv" style="margin-top:16px" data-i="projLead">Projekte aus Hochschule, Schule und Praxis – jeweils mit meiner Rolle und den eingesetzten Werkzeugen.</p>
+      <div class="projects" id="projGrid"></div>
+    </div>
+  </div>
+</section>
+
+<div class="asset v4 tband" data-asset="T1"><div class="art"></div><span class="tag">Higgsfield T1 · Übergang Papier → Interface 21:9 · Platzhalter</span></div>
+
+<section class="band pg" id="playground">
+  <div class="wrap page">
+    <aside class="margin rv"><div class="num" data-i="m4">Playground</div><div class="note" data-i="n4">alles live im Browser</div></aside>
+    <div>
+      <h2 class="rv" data-i="pgH">Was im Web heute möglich ist</h2>
+      <p class="lead mute rv" style="margin-top:16px" data-i="pgLead">Fünf kleine Produkte, direkt auf dieser Seite gebaut – ohne Framework, ohne Plug-in. Jedes greift ein Thema aus meiner Arbeit auf.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+
+      <div class="panel" role="tabpanel" id="p-net">
+        <div class="phead"><h3 data-i="netH">Wissensnetz in 3D</h3><p data-i="netP">Meine Kompetenzen als räumliches Netz. Ziehen zum Drehen, Knoten berühren zeigt Verbindungen.</p></div>
+        <div class="stage fig" id="netFig"><canvas id="netCanvas" aria-label="3D-Netz der Kompetenzen" role="img"></canvas><div class="netinfo" id="netInfo"></div><div class="hint" data-i="netHint">Ziehen · Wischen · Knoten antippen</div></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-ai" hidden>
+        <div class="phead"><h3 data-i="aiH">Frag meinen Lebenslauf</h3><p data-i="aiP">Ein Assistent, der nur aus meinem Lebenslauf antwortet. So erkläre ich in Schulungen, was ein Sprachmodell kann – und wo man nachprüfen sollte.</p></div>
+        <div class="stage chat">
+          <div class="top"><span class="mode" id="aiMode"><i></i><span data-i="aiOff">Offline-Demo · regelbasiert</span></span><button class="sugs" style="padding:0;border:0;background:none;color:var(--pgmute);font-size:13.5px" id="aiReset" data-i="aiReset">Neu starten</button></div>
+          <div class="log" id="aiLog" aria-live="polite"></div>
+          <div>
+            <div class="sugs" id="aiSugs"></div>
+            <form id="aiForm"><label class="sr" for="aiIn">Frage</label><input id="aiIn" autocomplete="off" maxlength="300"><button data-i="send">Senden</button></form>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-dash" hidden>
+        <div class="phead"><h3 data-i="dashH">Help-Desk-Cockpit</h3><p data-i="dashP">So würde ich ein Ticketsystem auswerten: Muster erkennen, Ursachen finden, Schulungen gezielt planen. Kategorie anklicken zum Filtern.</p></div>
+        <div class="stage">
+          <div class="kpis" id="kpis"></div>
+          <div class="dash">
+            <div><h4 id="lineTitle"></h4><div class="fig" id="lineFig"><svg id="lineSvg"></svg><div class="tip" id="tip"></div></div></div>
+            <div><h4 data-i="byCat">Anfragen nach Thema</h4><div class="bars" id="bars"></div></div>
+          </div>
+        </div>
+        <p class="sample" data-i="sample">Beispieldaten, simuliert – keine echten Daten der PH Ludwigsburg. Die Größenordnung orientiert sich an rund 30 Anfragen pro Woche.</p>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-quiz" hidden>
+        <div class="phead"><h3 data-i="quizH">Phishing-Check</h3><p data-i="quizP">Ein Lernmodul im Stil meines ICDL-Seminars: Echt oder Phishing? Nach jeder Antwort werden die Hinweise markiert.</p></div>
+        <div class="stage quiz">
+          <div><div class="prog" id="qProg"></div><div class="mail" id="qMail"></div><div class="qbtns"><button id="qReal" data-i="qReal">Echt</button><button id="qPhish" data-i="qPhish">Phishing</button></div></div>
+          <div class="feedback" id="qFb" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-jar" hidden>
+        <div class="phead"><h3 data-i="jarH">Jargon-Übersetzer</h3><p data-i="jarP">Fachbegriffe in Alltagssprache – meine tägliche Arbeit im Support, als kinetische Typografie.</p></div>
+        <div class="stage jargon"><div class="terms" id="terms"></div><div class="out"><div class="from" id="jFrom"></div><div class="to" id="jTo" aria-live="polite"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band karo" id="contact">
+  <div class="wrap page">
+    <aside class="margin rv"><div class="num" data-i="m5">Kontakt</div><div class="note" data-i="n5">Ich freue mich auf Ihre Nachricht</div></aside>
+    <div>
+      <h2 class="rv" data-i="cH">Lassen Sie uns sprechen</h2>
+      <div class="contact">
+        <div class="rv">
+          <a class="mailbig" href="mailto:tristan.joos@gmail.com">tristan.joos@gmail.com</a>
+          <div class="crow">
+            <button class="btn solid" id="copyBtn"><span data-i="copy">E-Mail kopieren</span></button>
+            <a class="btn" href="https://www.linkedin.com/in/tristan-joos-a29471302" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <ul class="clist">
+            <li><span data-i="cMail">E-Mail</span><div>tristan.joos@gmail.com</div></li>
+            <li><span>LinkedIn</span><div><a href="https://www.linkedin.com/in/tristan-joos-a29471302" target="_blank" rel="noopener">linkedin.com/in/tristan-joos-a29471302</a></div></li>
+            <li><span data-i="cLoc">Standort</span><div data-i="cLocV">Stuttgart, Baden-Württemberg</div></li>
+            <li><span data-i="cLang">Sprachen</span><div data-i="cLangV">Deutsch, Englisch (C1), Französisch (B1)</div></li>
+          </ul>
+          <div class="qrcard"><div class="code"><svg viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zu tristanjoos-wq.github.io"><path fill="currentColor" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM22 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM20 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM22 27h1v1h-1zM25 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM28 28h1v1h-1z"/></svg></div><div><p data-i="qrHint">Diese Seite weitergeben: QR-Code mit dem Handy scannen.</p><button class="btn" id="qrOpen" data-i="qrShow">Groß anzeigen</button></div></div>
+        </div>
+        <div class="asset v3 rv" data-asset="C1"><div class="art"></div><span class="tag">Higgsfield C1 · Papierflieger aus Karopapier 1:1 · Platzhalter</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Tristan Joos · Stuttgart · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html" data-i="privacy">Datenschutz</a></span></div></footer>
+
+<dialog id="qrDlg" aria-labelledby="qrTitle"><button class="x" id="qrX" aria-label="Schließen">×</button><div class="qwrap"><div class="big"><svg viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR-Code zu tristanjoos-wq.github.io"><path fill="currentColor" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM16 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM27 9h1v1h-1zM28 9h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM9 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM22 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM20 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM28 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM10 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM0 20h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM20 27h1v1h-1zM22 27h1v1h-1zM25 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM28 28h1v1h-1z"/></svg></div><h3 id="qrTitle">Tristan Joos</h3><div class="url">tristanjoos-wq.github.io</div><p class="mute" data-i="qrSub" style="margin:0">Mit der Handykamera scannen</p></div></dialog>
+<dialog id="projDlg" aria-labelledby="dlgTitle"><button class="x" id="dlgX" aria-label="Schließen">×</button><div id="dlgBody"></div></dialog>
+
+<script>
+{
+/* ============ CONTENT – edit here ============ */
+const CONFIG={showAssetTags:true,email:"tristan.joos@gmail.com",linkedin:"https://www.linkedin.com/in/tristan-joos-a29471302"};
+/* Higgsfield assets: set src (data: URI or relative file path) once generated; type "video" or "image". */
+const ASSETS={H1:{src:"h1.webp",type:"image"},A1:{src:"a1.webp",type:"image"},P1:{src:"p1.webp",type:"image"},P2:{src:"p2.webp",type:"image"},P3:{src:"p3.webp",type:"image"},P4:{src:"p4.webp",type:"image"},P5:{src:"p5.webp",type:"image"},T1:{src:"t1.webp",type:"image"},C1:{src:"c1.webp",type:"image"}};
+
+const T={
+de:{nAbout:"Über mich",nCv:"Werdegang",nProj:"Projekte",nPg:"Playground",nContact:"Kontakt",kicker:"M.Ed. Informatik · M.Ed. Deutsch & Sport · Stuttgart",
+heroSub:"Ich berate zu digitalen Lösungen, schule Menschen im Umgang mit IT und KI – und baue Werkzeuge, wenn es keine passenden gibt.",ctaCv:"Lebenslauf ansehen",ctaPg:"Zum Playground",ctaContact:"Kontakt",drag:"bewege die Maus übers Papier",
+s1:"Master-of-Education-Abschlüsse",s2:"Help-Desk-Anfragen pro Woche im Ticketsystem",s3:"Semester ICDL-Seminar, selbst konzipiert",s4:"Teilnehmende pro Seminardurchgang",
+m1:"Über mich",n1:"Technik erklären ist auch Technik.",aboutH:"Zwischen Code und Klassenzimmer",
+aboutLead:"Mein Weg führt durch zwei Welten. Im Studium mit Schwerpunkt Informatik habe ich gelernt, wie Software, Datenbanken und Datenanalyse funktionieren. Im Lehramt Deutsch und Sport habe ich gelernt, wie Menschen lernen – und woran Erklärungen scheitern.",
+aboutP:"An der PH Ludwigsburg kam beides zusammen: Ich habe Beschäftigte im Help-Desk unterstützt, ein ICDL-Seminar zu Office, IT-Sicherheit und DSGVO aufgebaut und Studierende wie Lehrende zu bwGPT beraten. Dabei hat sich gezeigt, wo meine Stärke liegt: Anforderungen verschiedener Nutzergruppen verstehen, Lösungen finden und sie so vermitteln, dass sie im Alltag ankommen.",
+m2:"Werdegang",n2:"Klick auf einen Eintrag für Details",cvH:"Lebenslauf, interaktiv",fAll:"Alles",fWork:"Beruf",fEdu:"Ausbildung",fVol:"Ehrenamt",dl:"Lebenslauf als PDF",
+m3:"Projekte",n3:"Wird laufend ergänzt",projH:"Ausgewählte Arbeiten",projLead:"Projekte aus Hochschule, Schule und Praxis – jeweils mit meiner Rolle und den eingesetzten Werkzeugen.",
+m4:"Playground",n4:"alles live im Browser",pgH:"Was im Web heute möglich ist",pgLead:"Fünf kleine Produkte, direkt auf dieser Seite gebaut – ohne Framework, ohne Plug-in. Jedes greift ein Thema aus meiner Arbeit auf.",
+netH:"Wissensnetz in 3D",netP:"Meine Kompetenzen als räumliches Netz. Ziehen zum Drehen, Knoten berühren zeigt Verbindungen.",netHint:"Ziehen · Wischen · Knoten antippen",
+aiH:"Frag meinen Lebenslauf",aiP:"Ein Assistent, der nur aus meinem Lebenslauf antwortet. So erkläre ich in Schulungen, was ein Sprachmodell kann – und wo man nachprüfen sollte.",aiOff:"Offline-Demo · regelbasiert",aiLive:"Live · Claude beantwortet aus dem Lebenslauf",aiReset:"Neu starten",send:"Senden",aiPh:"Frage zu Tristans Werdegang …",
+dashH:"Help-Desk-Cockpit",dashP:"So würde ich ein Ticketsystem auswerten: Muster erkennen, Ursachen finden, Schulungen gezielt planen. Kategorie anklicken zum Filtern.",byCat:"Anfragen nach Thema",sample:"Beispieldaten, simuliert – keine echten Daten der PH Ludwigsburg. Die Größenordnung orientiert sich an rund 30 Anfragen pro Woche.",
+quizH:"Phishing-Check",quizP:"Ein Lernmodul im Stil meines ICDL-Seminars: Echt oder Phishing? Nach jeder Antwort werden die Hinweise markiert.",qReal:"Echt",qPhish:"Phishing",
+jarH:"Jargon-Übersetzer",jarP:"Fachbegriffe in Alltagssprache – meine tägliche Arbeit im Support, als kinetische Typografie.",
+m5:"Kontakt",n5:"Ich freue mich auf Ihre Nachricht",cH:"Lassen Sie uns sprechen",copy:"E-Mail kopieren",copied:"Kopiert ✓",cMail:"E-Mail",cLoc:"Standort",cLocV:"Stuttgart, Baden-Württemberg",cLang:"Sprachen",cLangV:"Deutsch, Englisch (C1), Französisch (B1)",
+foot:"Von Hand gebaut mit HTML, CSS und JavaScript – ohne Template.",privacy:"Datenschutz",qrHint:"Diese Seite weitergeben: QR-Code mit dem Handy scannen.",qrShow:"Groß anzeigen",qrSub:"Mit der Handykamera scannen",more:"Details",role:"Rolle",tools:"Werkzeuge",when:"Zeitraum",
+dlBusy:"PDF wird erstellt …",dlOk:"Download gestartet.",dlNo:"Downloads sind in dieser Vorschau gesperrt. Auf der eigenen Domain lädt der Button die Datei direkt.",dlErr:"Das PDF konnte nicht erstellt werden. Bitte später erneut versuchen.",
+nodes:["Technologie","Bildung","Menschen"],title:[["Technologie,",""],["Bildung","em"],["& Menschen",""],["verbinden.",""]]},
+en:{nAbout:"About",nCv:"Experience",nProj:"Projects",nPg:"Playground",nContact:"Contact",kicker:"M.Ed. Computer Science · M.Ed. German & Sports · Stuttgart",
+heroSub:"I advise on digital solutions, train people to work with IT and AI – and build tools when the right ones don't exist.",ctaCv:"View CV",ctaPg:"Open playground",ctaContact:"Contact",drag:"move your cursor across the paper",
+s1:"Master of Education degrees",s2:"help-desk requests per week in the ticket system",s3:"semesters of an ICDL course I designed",s4:"participants per course run",
+m1:"About",n1:"Explaining tech is tech, too.",aboutH:"Between code and classroom",
+aboutLead:"My path runs through two worlds. Studying with a focus on computer science taught me how software, databases and data analysis work. Training as a teacher of German and sports taught me how people learn – and where explanations fail.",
+aboutP:"At the University of Education Ludwigsburg both came together: I supported staff at the help desk, built an ICDL course on Office, IT security and GDPR, and advised students and lecturers on bwGPT. That showed me where my strength lies: understanding what different user groups need, finding solutions and explaining them so they work in everyday life.",
+m2:"Experience",n2:"Click an entry for details",cvH:"An interactive CV",fAll:"All",fWork:"Work",fEdu:"Education",fVol:"Volunteering",dl:"Download CV as PDF",
+m3:"Projects",n3:"Updated continuously",projH:"Selected work",projLead:"Projects from university, school and practice – each with my role and the tools I used.",
+m4:"Playground",n4:"all live in the browser",pgH:"What the web can do today",pgLead:"Five small products, built right into this page – no framework, no plug-in. Each one picks up a topic from my work.",
+netH:"Knowledge network in 3D",netP:"My skills as a spatial network. Drag to rotate, touch a node to see its connections.",netHint:"Drag · swipe · tap a node",
+aiH:"Ask my CV",aiP:"An assistant that answers only from my CV. This is how I explain in trainings what a language model can do – and where to double-check.",aiOff:"Offline demo · rule-based",aiLive:"Live · Claude answers from the CV",aiReset:"Restart",send:"Send",aiPh:"Ask about Tristan's background …",
+dashH:"Help-desk cockpit",dashP:"How I would analyse a ticket system: spot patterns, find causes, plan training where it's needed. Click a category to filter.",byCat:"Requests by topic",sample:"Sample data, simulated – not real data from PH Ludwigsburg. The volume is modelled on roughly 30 requests per week.",
+quizH:"Phishing check",quizP:"A learning module in the style of my ICDL course: real or phishing? After each answer the warning signs are highlighted.",qReal:"Real",qPhish:"Phishing",
+jarH:"Jargon translator",jarP:"Technical terms in plain language – my daily work in support, as kinetic typography.",
+m5:"Contact",n5:"Looking forward to hearing from you",cH:"Let's talk",copy:"Copy email",copied:"Copied ✓",cMail:"Email",cLoc:"Location",cLocV:"Stuttgart, Germany",cLang:"Languages",cLangV:"German (native), English (C1), French (B1)",
+foot:"Hand-built with HTML, CSS and JavaScript – no template.",privacy:"Privacy",qrHint:"Share this page: scan the QR code with your phone.",qrShow:"Show full screen",qrSub:"Scan with your phone camera",more:"Details",role:"Role",tools:"Tools",when:"Period",
+dlBusy:"Creating PDF …",dlOk:"Download started.",dlNo:"Downloads are blocked in this preview. On its own domain the button saves the file directly.",dlErr:"The PDF could not be created. Please try again later.",
+nodes:["Technology","Education","People"],title:[["Connecting",""],["technology,",""],["education","em"],["& people.",""]]}
+};
+
+const CHAPTERS=[
+{h:{de:"Verstehen",en:"Understand"},p:{de:"Softwaretechnik, Datenbanken, Data Science. Datenanalyse mit R und SPSS in der Psychologie.",en:"Software engineering, databases, data science. Data analysis with R and SPSS in psychology research."}},
+{h:{de:"Vermitteln",en:"Teach"},p:{de:"Unterricht in den Klassen 5–10, ein eigenes ICDL-Seminar, Anleitungen und Handbücher für Cloud und Office.",en:"Teaching grades 5–10, my own ICDL course, guides and manuals for cloud and Office."}},
+{h:{de:"Beraten",en:"Advise"},p:{de:"Help-Desk im Ticketsystem, KI-Beratung zu bwGPT, Angebote und Betreuung von Geschäftskunden.",en:"Help desk in a ticket system, AI advice on bwGPT, quotes and support for business clients."}},
+{h:{de:"Bauen",en:"Build"},p:{de:"Eine Web-App für die Bundesjugendspiele, Websitegestaltung mit TYPO3, Technik für eine hybride Ringvorlesung.",en:"A web app for a school sports day, website design with TYPO3, the tech setup for a hybrid lecture series."}}
+];
+
+const CV=[
+{t:"work",when:"02/2026 – 11/2026",title:{de:"Lehramtsanwärter Sek I",en:"Trainee teacher, lower secondary"},org:{de:"Seminar für Ausbildung und Fortbildung der Lehrkräfte Reutlingen",en:"Teacher training seminar Reutlingen"},
+pts:{de:["Unterricht Deutsch und Sport, Klassen 5–10","Gruppensprecher gegenüber der Seminarleitung","Web-App-Entwicklung für die Bundesjugendspiele"],en:["Teaching German and sports, grades 5–10","Group spokesperson towards the seminar management","Built a web app for the national school sports day (Bundesjugendspiele)"]},tags:["Unterricht","Web-App"]},
+{t:"work",when:"04/2025 – 08/2026",title:{de:"Wissenschaftliche Hilfskraft, Informatik & MIT",en:"Research assistant, computer science & media/IT"},org:{de:"Pädagogische Hochschule Ludwigsburg",en:"University of Education Ludwigsburg"},
+pts:{de:["ICDL-Seminar für Beschäftigte konzipiert und geleitet: Office, IT-Sicherheit, DSGVO, Data Analytics (3 Semester à ca. 15 Personen)","IT-Help-Desk im Ticketsystem (ca. 30 Anfragen pro Woche)","Anleitungen und Handbücher zu Cloud und Office","KI-Beratung zu bwGPT für Studierende und Lehrende"],en:["Designed and led an ICDL course for staff: Office, IT security, GDPR, data analytics (3 semesters, approx. 15 people each)","IT help desk in a ticket system (approx. 30 requests per week)","Guides and manuals for cloud and Office","AI advice on bwGPT for students and lecturers"]},tags:["ICDL","Help-Desk","bwGPT","Microsoft 365"]},
+{t:"work",when:"09/2025 – 04/2026",title:{de:"Wissenschaftliche Hilfskraft, Erziehungswissenschaft",en:"Research assistant, educational science"},org:{de:"Pädagogische Hochschule Ludwigsburg",en:"University of Education Ludwigsburg"},
+pts:{de:["Technik und Moderation der Ringvorlesung „Städte für morgen“ (hybrid)","Websitegestaltung mit TYPO3"],en:["Tech and moderation for the hybrid lecture series “Cities for tomorrow”","Website design with TYPO3"]},tags:["Hybrid-Events","TYPO3"]},
+{t:"work",when:"05/2024 – 03/2025",title:{de:"Wissenschaftliche Hilfskraft, Psychologie",en:"Research assistant, psychology"},org:{de:"Pädagogische Hochschule Ludwigsburg",en:"University of Education Ludwigsburg"},
+pts:{de:["Datenanalyse mit R und SPSS (Regressions- und Kausalanalysen)"],en:["Data analysis with R and SPSS (regression and causal analyses)"]},tags:["R","SPSS"]},
+{t:"work",when:"08/2019 – 09/2020",title:{de:"Postzusteller (Vollzeit)",en:"Mail carrier (full-time)"},org:{de:"Deutsche Post AG",en:"Deutsche Post AG"},pts:{de:["Vollzeitstelle zwischen Abitur und Studium"],en:["Full-time job between school and university"]},tags:[]},
+{t:"work",when:"2019 – 2023",title:{de:"Vertrieb & Kundenbetreuung",en:"Sales & customer care"},org:{de:"Uli Joos Baumaschinenhandel",en:"Uli Joos Baumaschinenhandel (construction machinery)"},pts:{de:["Betreuung von Geschäftskunden (B2B)","Erstellung von Angeboten"],en:["Support for business clients (B2B)","Preparing quotes"]},tags:["B2B"]},
+{t:"edu",when:"10/2024 – 03/2026",title:{de:"Master of Education (M.Ed.) Informatik",en:"Master of Education (M.Ed.) Computer Science"},org:{de:"Pädagogische Hochschule Ludwigsburg",en:"University of Education Ludwigsburg"},
+pts:{de:["Schwerpunkte: Softwaretechnik, Datenbanken, Data Science","Masterarbeit (Note 1,3): Fragebogen zu Lernerfahrungen im digitalen Lernspiel Prosodiya"],en:["Focus: software engineering, databases, data science","Master's thesis (grade 1.3): questionnaire on learning experiences in the digital learning game Prosodiya"]},tags:["Softwaretechnik","Datenbanken","Data Science"]},
+{t:"edu",when:"04/2024 – 03/2026",title:{de:"Master of Education (M.Ed.) Deutsch & Sport",en:"Master of Education (M.Ed.) German & Sports"},org:{de:"Pädagogische Hochschule Ludwigsburg",en:"University of Education Ludwigsburg"},pts:{de:["Gesamtnote 1,2","Masterarbeit: Note 1,0"],en:["Overall grade 1.2","Master's thesis: grade 1.0"]},tags:[]},
+{t:"edu",when:"10/2020 – 03/2024",title:{de:"Bachelor of Arts (B.A.) Sport & Deutsch",en:"Bachelor of Arts (B.A.) Sports & German"},org:{de:"Pädagogische Hochschule Weingarten",en:"University of Education Weingarten"},pts:{de:["Zuvor Lehramt Deutsch & Geschichte, Universität Tübingen (10/2020 – 09/2021)"],en:["Previously teacher training in German & history, University of Tübingen (10/2020 – 09/2021)"]},tags:[]},
+{t:"edu",when:"2010 – 2019",title:{de:"Abitur",en:"Abitur (university entrance qualification)"},org:{de:"Evangelisches Schulzentrum Michelbach",en:"Evangelisches Schulzentrum Michelbach"},pts:{de:[],en:[]},tags:[]},
+{t:"vol",when:"2024 – 2026",title:{de:"Übungsleiter Psychomotorik · Deutschkurs für Geflüchtete",en:"Psychomotor coach · German course for refugees"},org:{de:"MTV 1846 e.V. · Jugendwohnheim Ludwigsburg",en:"MTV 1846 e.V. · youth hostel Ludwigsburg"},pts:{de:[],en:[]},tags:[]}
+];
+
+const SKILLS=[
+{h:{de:"Programmierung & Daten",en:"Programming & data"},items:[["Python"],["Java"],["SQL"],["R"],["Machine Learning",{de:"Studium",en:"degree"}],["SPSS"]]},
+{h:{de:"Digitale Werkzeuge",en:"Digital tools"},items:[["Microsoft 365"],["Moodle"],[{de:"Cloud-Lösungen",en:"Cloud solutions"},{de:"Anleitungen",en:"guides"}],[{de:"Ticketsystem",en:"Ticket system"}],["TYPO3"],[{de:"bwGPT & KI-Tools",en:"bwGPT & AI tools"}]]},
+{h:{de:"Beratung & Vermittlung",en:"Consulting & teaching"},items:[[{de:"KI-Beratung",en:"AI advisory"}],[{de:"Bedarfsanalyse",en:"Needs analysis"}],[{de:"Workshops & Schulungen",en:"Workshops & training"}],[{de:"Präsentation & Moderation",en:"Presenting & moderating"}],[{de:"IT-Sicherheit & DSGVO",en:"IT security & GDPR"},"ICDL"]]},
+{h:{de:"Sprachen",en:"Languages"},items:[[{de:"Deutsch",en:"German"},{de:"Muttersprache",en:"native"}],[{de:"Englisch",en:"English"},"C1"],[{de:"Französisch",en:"French"},"B1"]]}
+];
+
+/* PROJECTS – to add one: copy an object, give it a new asset id (P6 …) and add that id to ASSETS above. */
+const PROJECTS=[
+{id:"P1",v:"",kind:{de:"Web-App · Schule",en:"Web app · school"},title:{de:"Bundesjugendspiele digital",en:"Sports day, digital"},
+short:{de:"Erfassung und Auswertung der Bundesjugendspiele als Web-App statt auf Papierlisten.",en:"Recording and evaluating the school sports day in a web app instead of paper lists."},
+long:{de:"Während des Vorbereitungsdienstes habe ich für die Bundesjugendspiele eine Web-App entwickelt, mit der Ergebnisse erfasst und ausgewertet werden. Papierlisten und manuelles Zusammenrechnen entfallen. Screenshots und eine Demo folgen.",en:"During my teacher training I developed a web app for the national school sports day that records and evaluates results – replacing paper lists and manual tallying. Screenshots and a demo will follow."},
+role:{de:"Konzeption und Entwicklung",en:"Concept and development"},tools:"Web-App",when:"2026"},
+{id:"P2",v:"v2",kind:{de:"Schulung · Hochschule",en:"Training · university"},title:{de:"ICDL-Seminar für Beschäftigte",en:"ICDL course for staff"},
+short:{de:"Office, IT-Sicherheit, DSGVO und Data Analytics – drei Semester lang selbst konzipiert und geleitet.",en:"Office, IT security, GDPR and data analytics – designed and led for three semesters."},
+long:{de:"Anderthalb Jahre lang habe ich jedes Semester ein ICDL-Seminar zu Office, IT-Sicherheit und DSGVO konzipiert und geleitet, mit jeweils rund 15 Teilnehmenden. Die Schulungsunterlagen habe ich nach jedem Durchlauf weiterentwickelt.",en:"For a year and a half I designed and led an ICDL course every semester on Office, IT security and GDPR, with around 15 participants each. I refined the training materials after every run."},
+role:{de:"Konzeption, Durchführung, Material",en:"Design, delivery, materials"},tools:"Microsoft 365 · ICDL",when:"2025 – 2026"},
+{id:"P3",v:"v3",kind:{de:"Forschung · Masterarbeit",en:"Research · master's thesis"},title:{de:"Lernerfahrungen in Lernspielen messen",en:"Measuring learning in serious games"},
+short:{de:"Entwicklung und Pilotierung eines Fragebogens zum digitalen Lernspiel Prosodiya.",en:"Developing and piloting a questionnaire on the digital learning game Prosodiya."},
+long:{de:"In meiner Masterarbeit im Fach Informatik habe ich einen Fragebogen zu Lernerfahrungen in digitalen Lernspielen entwickelt und pilotiert. Grundlage war eine Stichprobe von 104 Personen, ausgewertet mit einer explorativen Faktorenanalyse in SPSS. Note: 1,3.",en:"For my computer science master's thesis I developed and piloted a questionnaire on learning experiences in digital learning games, based on a sample of 104 people and an exploratory factor analysis in SPSS. Grade: 1.3."},
+role:{de:"Autor",en:"Author"},tools:"SPSS · Explorative Faktorenanalyse",when:"2026"},
+{id:"P4",v:"v4",kind:{de:"KI-Beratung",en:"AI advisory"},title:{de:"bwGPT verständlich machen",en:"Making bwGPT understandable"},
+short:{de:"Beratung von Studierenden und Lehrenden zum KI-Dienst bwGPT, plus Anleitungen für Cloud und Office.",en:"Advising students and lecturers on the AI service bwGPT, plus guides for cloud and Office."},
+long:{de:"An der PH Ludwigsburg habe ich Studierende und Lehrende zu bwGPT beraten: was das Werkzeug kann, wofür es sich eignet und worauf man achten sollte. Ergänzend habe ich Anleitungen und Handbücher zu Cloud- und Office-Themen erstellt.",en:"At PH Ludwigsburg I advised students and lecturers on bwGPT: what it can do, what it is good for and what to watch out for. I also wrote guides and manuals on cloud and Office topics."},
+role:{de:"Beratung, Dokumentation",en:"Advice, documentation"},tools:"bwGPT · Microsoft 365 · Cloud",when:"2025 – 2026"},
+{id:"P5",v:"",kind:{de:"Event-Technik · Web",en:"Event tech · web"},title:{de:"Ringvorlesung „Städte für morgen“",en:"Lecture series “Cities for tomorrow”"},
+short:{de:"Technik und Moderation einer hybriden Vorlesungsreihe, dazu Websitegestaltung mit TYPO3.",en:"Tech and moderation for a hybrid lecture series, plus website design with TYPO3."},
+long:{de:"Für die Erziehungswissenschaft habe ich die Technik der hybriden Ringvorlesung „Städte für morgen“ betreut und moderiert. Außerdem habe ich Webseiten mit TYPO3 gestaltet.",en:"For educational science I ran the tech for the hybrid lecture series “Cities for tomorrow” and moderated it. I also designed web pages with TYPO3."},
+role:{de:"Technik, Moderation, Web",en:"Tech, moderation, web"},tools:"Hybride Veranstaltungstechnik · TYPO3",when:"2025 – 2026"},
+{id:"P6",v:"",ph:true,kind:{de:"Platzhalter",en:"Placeholder"},title:{de:"Nächstes Projekt",en:"Next project"},
+short:{de:"Dieser Platz ist für das nächste Projekt reserviert.",en:"This slot is reserved for the next project."},
+long:{de:"Neue Projekte werden im Array PROJECTS im Quelltext ergänzt: Titel, Beschreibung, Rolle, Werkzeuge und ein Bild genügen.",en:"New projects are added to the PROJECTS array in the source: title, description, role, tools and an image are enough."},
+role:{de:"–",en:"–"},tools:"–",when:"–"}
+];
+
+/* ============ helpers ============ */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let lang="de";try{const s=localStorage.getItem("tj-lang");if(s==="en"||s==="de")lang=s;}catch(e){}
+const L=o=>o&&typeof o==="object"&&!Array.isArray(o)?(o[lang]??o.de):o;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* ============ i18n ============ */
+function applyLang(){
+  document.documentElement.lang=lang;
+  $$("[data-i]").forEach(el=>{const v=T[lang][el.dataset.i];if(typeof v==="string")el.textContent=v});
+  $$("#langBtn span").forEach(s=>s.classList.toggle("on",s.dataset.l===lang));
+  $("#heroTitle").innerHTML=T[lang].title.map((w,i)=>`<span class="w"><span style="animation-delay:${.15+i*.12}s">${w[1]==="em"?"<em>"+esc(w[0])+"</em>":esc(w[0])}</span></span>`).join(" ");
+  $("#aiIn").placeholder=T[lang].aiPh;
+  renderChapters();renderCV();renderSkills();renderProjects();renderTabs();renderDash();renderQuiz();renderTerms();setMode();
+  if(window.__heroRedraw)window.__heroRedraw();
+}
+$("#langBtn").addEventListener("click",()=>{lang=lang==="de"?"en":"de";try{localStorage.setItem("tj-lang",lang)}catch(e){}applyLang();aiReset()});
+
+/* ============ header ============ */
+const hdr=$("#hdr");
+addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>30),{passive:true});
+$("#menuBtn").addEventListener("click",e=>{const o=$("#links").classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o)});
+$$("#links a").forEach(a=>a.addEventListener("click",()=>{$("#links").classList.remove("open");$("#menuBtn").setAttribute("aria-expanded","false")}));
+const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+["about","cv","projects","playground","contact"].forEach(id=>secObs.observe(document.getElementById(id)));
+
+/* ============ reveal + counters ============ */
+const rvObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rvObs.unobserve(e.target)}}),{threshold:.12});
+function watchRv(){$$(".rv:not(.in)").forEach(el=>rvObs.observe(el))}
+const cntObs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cntObs.unobserve(e.target);
+  $$("[data-count]").forEach(el=>{const to=+el.dataset.count,pre=el.dataset.pre||"";if(RM){el.textContent=pre+to;return}const t0=performance.now();
+  const step=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}),{threshold:.4});
+cntObs.observe($("#stats"));
+
+/* ============ assets ============ */
+function fillAssets(root=document){root.querySelectorAll(".asset[data-asset]").forEach(el=>{
+  const a=ASSETS[el.dataset.asset];const tag=el.querySelector(".tag");if(tag&&!CONFIG.showAssetTags)tag.remove();
+  if(!a||!a.src||el.classList.contains("filled"))return;
+  const m=document.createElement(a.type==="video"?"video":"img");m.src=a.src;
+  if(a.type==="video"){m.muted=true;m.loop=true;m.playsInline=true;m.autoplay=!RM;m.setAttribute("aria-hidden","true")}else{m.alt="";m.loading="lazy"}
+  el.appendChild(m);el.classList.add("filled")})}
+
+/* ============ hero canvas: warping Karopapier + node network ============ */
+{
+  const cv=$("#heroCanvas"),cx=cv.getContext("2d");let W=0,H=0,dpr=1,px=-999,py=-999,tx=-999,ty=-999,run=false,t=0;
+  const S=26;
+  function size(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);if(!run)draw()}
+  function nodePos(){const m=W<860;const fr=$(".hero .frame"),f=fr.getBoundingClientRect(),c=cv.getBoundingClientRect();const x0=f.left-c.left,y0=f.top-c.top,fw=f.width,fh=f.height;
+    if(fr.classList.contains("filled")){const sc=Math.max(fw/928,fh/1152),Dw=928*sc,Dh=1152*sc;return [[.22,.5],[.52,.5],[.79,.5]].map(([u,v])=>[x0+fw/2+(u-.5)*Dw,y0+fh/2+(v-.5)*Dh])}
+    return m?[[x0+fw*.22,y0+fh*.3],[x0+fw*.78,y0+fh*.38],[x0+fw*.5,y0+fh*.8]]:[[x0+fw*.12,y0+fh*.18],[x0+fw*.92,y0+fh*.42],[x0+fw*.38,y0+fh*.9]]}
+  function warp(x,y){const dx=x-px,dy=y-py,d=Math.hypot(dx,dy),R=170;if(d>R||d<.01)return[x,y];const k=Math.pow(1-d/R,2)*22;return[x+dx/d*k,y+dy/d*k]}
+  function draw(){
+    px+=(tx-px)*.15;py+=(ty-py)*.15;
+    cx.clearRect(0,0,W,H);
+    const g=css("--blue"),r=css("--red"),ink=css("--ink");
+    cx.strokeStyle=g;cx.globalAlpha=.16;cx.lineWidth=1;
+    const near=Math.hypot(px-W/2,py-H/2)<Math.hypot(W,H);
+    if(near&&px>-500){
+      for(let y=0;y<=H+S;y+=S){cx.beginPath();for(let x=0;x<=W+S;x+=S/2){const p=warp(x,y);x?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])}cx.stroke()}
+      for(let x=0;x<=W+S;x+=S){cx.beginPath();for(let y=0;y<=H+S;y+=S/2){const p=warp(x,y);y?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])}cx.stroke()}
+    }
+    cx.globalAlpha=1;
+    const filled=$(".hero .frame").classList.contains("filled");
+    const N=nodePos().map((p,i)=>filled?p:[p[0]+Math.sin(t/900+i*2)*6,p[1]+Math.cos(t/1100+i)*6]);
+    if(!filled){cx.setLineDash([2,7]);cx.lineDashOffset=-t/40;cx.lineWidth=1.6;cx.strokeStyle="#fff";cx.globalAlpha=.9;
+    for(let i=0;i<3;i++){const a=N[i],b=N[(i+1)%3];cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+    cx.setLineDash([])}
+    if(px>-500){let bi=0,bd=1e9;N.forEach((n,i)=>{const d=Math.hypot(n[0]-px,n[1]-py);if(d<bd){bd=d;bi=i}});
+      if(bd<420){cx.strokeStyle=r;cx.globalAlpha=Math.max(.15,1-bd/420);cx.lineWidth=1.5;cx.beginPath();cx.moveTo(px,py);cx.lineTo(N[bi][0],N[bi][1]);cx.stroke();cx.globalAlpha=1;cx.fillStyle=r;cx.beginPath();cx.arc(px,py,4,0,7);cx.fill()}}
+    if(filled&&!RM){const fr=$(".hero .frame").getBoundingClientRect(),c=cv.getBoundingClientRect(),fx=fr.left-c.left,fy=fr.top-c.top;
+      cx.save();cx.beginPath();cx.rect(fx,fy,fr.width,fr.height);cx.clip();cx.globalCompositeOperation="screen";
+      N.forEach((n,i)=>{const a=.25+.2*Math.sin(t/700+i*2.1),R=70+10*Math.sin(t/900+i);const g=cx.createRadialGradient(n[0],n[1],0,n[0],n[1],R);g.addColorStop(0,`rgba(135,148,255,${a})`);g.addColorStop(1,"rgba(36,51,201,0)");cx.fillStyle=g;cx.beginPath();cx.arc(n[0],n[1],R,0,7);cx.fill()});
+      const fl=.45+.35*Math.sin(t/180)*Math.sin(t/430);cx.strokeStyle=`rgba(255,80,60,${fl})`;cx.lineWidth=2;cx.shadowColor="#ff3b2b";cx.shadowBlur=14;
+      const a0=N[0],a1=N[1],dx=a1[0]-a0[0];cx.beginPath();cx.moveTo(a0[0],a0[1]);cx.bezierCurveTo(a0[0]+dx*.35,a0[1]+dx*.12,a0[0]+dx*.6,a0[1]-dx*.12,a1[0],a1[1]);cx.stroke();cx.shadowBlur=0;
+      if(!draw.dust)draw.dust=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),v:.00006+Math.random()*.00016,r:.6+Math.random()*1.6,o:Math.random()*6}));
+      draw.dust.forEach(d=>{d.y-=d.v*16;if(d.y<0){d.y=1;d.x=Math.random()}const x=fx+d.x*fr.width+Math.sin(t/2000+d.o)*8,y=fy+d.y*fr.height;cx.fillStyle=`rgba(170,185,255,${.25+.25*Math.sin(t/800+d.o)})`;cx.beginPath();cx.arc(x,y,d.r,0,7);cx.fill()});
+      cx.restore()}
+    cx.globalAlpha=1;cx.font="600 14px 'Inter Tight',system-ui,sans-serif";
+    N.forEach((n,i)=>{const pul=RM?0:(Math.sin(t/500+i)+1)*3;
+      if(filled){cx.strokeStyle="rgba(255,255,255,.55)";cx.lineWidth=1.2;cx.beginPath();cx.arc(n[0],n[1],30+pul,0,7);cx.stroke()}else{cx.fillStyle="rgba(255,255,255,.18)";cx.beginPath();cx.arc(n[0],n[1],14+pul,0,7);cx.fill();cx.fillStyle="#fff";cx.beginPath();cx.arc(n[0],n[1],6,0,7);cx.fill()}
+      const lb=T[lang].nodes[i],w=cx.measureText(lb).width;const lx=filled?Math.max(8,Math.min(W-w-24,n[0]-w/2-8)):Math.min(W-w-24,n[0]+14),ly=filled?(i===1?n[1]+62:n[1]-46):n[1]-14;
+      cx.fillStyle="rgba(10,13,26,.78)";cx.fillRect(lx,ly-15,w+16,24);cx.fillStyle="#fff";cx.fillText(lb,lx+8,ly+2)});
+  }
+  function loop(ts){t=ts;draw();if(run)requestAnimationFrame(loop)}
+  const hero=$(".hero");
+  hero.addEventListener("pointermove",e=>{const c=cv.getBoundingClientRect();tx=e.clientX-c.left;ty=e.clientY-c.top;if(px<-500){px=tx;py=ty}if(RM)draw()});
+  hero.addEventListener("pointerleave",()=>{tx=ty=px=py=-999;if(RM)draw()});
+  const ro=new ResizeObserver(size);ro.observe(cv);
+  const vis=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run&&!RM){run=true;requestAnimationFrame(loop)}else if(!v)run=false});vis.observe(hero);
+  document.fonts&&document.fonts.ready.then(()=>{if(!run)draw()});
+  window.__heroRedraw=()=>{if(!run)draw()};
+}
+
+/* ============ about / cv / skills ============ */
+function renderChapters(){$("#chapters").innerHTML=CHAPTERS.map(c=>`<div class="chap"><h3>${esc(L(c.h))}</h3><p>${esc(L(c.p))}</p></div>`).join("")}
+let filter="all";
+function renderCV(){
+  const open=new Set($$("#timeline details[open]").map(d=>d.dataset.k));
+  $("#timeline").innerHTML=CV.map((e,i)=>{const pts=L(e.pts);const k="e"+i;return `<li class="${e.t}" data-t="${e.t}" ${filter!=="all"&&filter!==e.t?"hidden":""}><div class="when">${esc(e.when)}</div><div class="body"><details data-k="${k}" ${open.has(k)||(i===1&&!open.size&&!renderCV.done)?"open":""}><summary><h3>${esc(L(e.title))}</h3><div class="org">${esc(L(e.org))}</div></summary>${pts.length?`<ul>${pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}${e.tags.length?`<div class="chips">${e.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join("")}</div>`:""}</details></div></li>`}).join("");
+  renderCV.done=true;
+}
+$$(".seg button").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderCV()}));
+function renderSkills(){$("#skills").innerHTML=SKILLS.map(g=>`<div><h3>${esc(L(g.h))}</h3><ul>${g.items.map(it=>`<li><span>${esc(L(it[0]))}</span>${it[1]?`<small>${esc(L(it[1]))}</small>`:""}</li>`).join("")}</ul></div>`).join("")}
+
+/* ============ CV PDF ============ */
+let jsPDFp=null;
+function loadJsPDF(){if(window.jspdf)return Promise.resolve();if(jsPDFp)return jsPDFp;jsPDFp=new Promise((res,rej)=>{const s=document.createElement("script");s.src="jspdf.umd.min.js";s.onload=res;s.onerror=()=>{jsPDFp=null;rej(new Error("load"))};document.head.appendChild(s)});return jsPDFp}
+function buildPDF(){
+  const {jsPDF}=window.jspdf;const d=new jsPDF({unit:"mm",format:"a4"});const M=18,Wd=210-2*M;let y=22;
+  const blue=[36,51,201],red=[217,43,34],ink=[17,19,26],mute=[85,90,104];
+  const need=h=>{if(y+h>282){d.addPage();y=20}};
+  d.setFillColor(...blue);d.rect(0,0,210,6,"F");
+  d.setFont("helvetica","bold");d.setFontSize(24);d.setTextColor(...ink);d.text("Tristan Joos",M,y+4);y+=11;
+  d.setFont("helvetica","normal");d.setFontSize(11);d.setTextColor(...mute);d.text(lang==="de"?"M.Ed. Informatik | M.Ed. Deutsch & Sport":"M.Ed. Computer Science | M.Ed. German & Sports",M,y);y+=6;
+  d.text(`Stuttgart  ·  ${CONFIG.email}  ·  linkedin.com/in/tristan-joos-a29471302`,M,y);y+=10;
+  const sec=t=>{need(14);d.setFont("helvetica","bold");d.setFontSize(10.5);d.setTextColor(...red);d.text(t.toUpperCase(),M,y);d.setDrawColor(...red);d.setLineWidth(.3);d.line(M,y+1.6,M+Wd,y+1.6);y+=8};
+  const entry=e=>{const pts=L(e.pts);const lines=pts.map(p=>d.splitTextToSize(p,Wd-40));const h=10+lines.reduce((a,l)=>a+l.length*4.6,0);need(h);
+    d.setFont("helvetica","normal");d.setFontSize(9.5);d.setTextColor(...mute);d.text(e.when,M,y);
+    d.setFont("helvetica","bold");d.setFontSize(11);d.setTextColor(...ink);d.splitTextToSize(L(e.title),Wd-40).forEach((l,i)=>d.text(l,M+40,y+i*5));y+=5*d.splitTextToSize(L(e.title),Wd-40).length;
+    d.setFont("helvetica","normal");d.setFontSize(9.8);d.setTextColor(...mute);d.text(L(e.org),M+40,y);y+=5;
+    d.setTextColor(...ink);lines.forEach(l=>{l.forEach((ln,i)=>{d.text((i?"  ":"• ")+ln,M+40,y);y+=4.6})});y+=3.5};
+  sec(lang==="de"?"Profil":"Profile");d.setFont("helvetica","normal");d.setFontSize(10.2);d.setTextColor(...ink);
+  d.splitTextToSize(T[lang].heroSub+" "+T[lang].aboutP,Wd).forEach(l=>{need(5);d.text(l,M,y);y+=4.9});y+=4;
+  sec(lang==="de"?"Berufserfahrung":"Experience");CV.filter(e=>e.t==="work").forEach(entry);
+  sec(lang==="de"?"Ausbildung":"Education");CV.filter(e=>e.t==="edu").forEach(entry);
+  sec(lang==="de"?"Ehrenamt":"Volunteering");CV.filter(e=>e.t==="vol").forEach(entry);
+  sec(lang==="de"?"Kompetenzen":"Skills");SKILLS.forEach(g=>{need(7);d.setFont("helvetica","bold");d.setFontSize(10);d.setTextColor(...ink);d.text(L(g.h),M,y);d.setFont("helvetica","normal");
+    const txt=g.items.map(it=>L(it[0])+(it[1]&&g.h.de==="Sprachen"?" ("+L(it[1])+")":"")).join("  ·  ");const ls=d.splitTextToSize(txt,Wd-55);ls.forEach((l,i)=>d.text(l,M+55,y+i*4.8));y+=4.8*ls.length+2.5});
+  return d.output("blob");
+}
+$("#dlBtn").addEventListener("click",async()=>{
+  const msg=$("#dlMsg");msg.textContent=T[lang].dlBusy;const fn=lang==="de"?"Lebenslauf_Tristan_Joos.pdf":"CV_Tristan_Joos.pdf";
+  let blob;try{await loadJsPDF();blob=buildPDF()}catch(e){msg.textContent=T[lang].dlErr;return}
+  const inClaude=!!(window.claude&&window.claude.use);
+  if(inClaude){let dl=null;try{dl=await window.claude.use("downloads")}catch(e){}
+    if(dl){try{await dl.save({filename:fn,data:blob});msg.textContent=T[lang].dlOk}catch(e){msg.textContent=""}}else msg.textContent=T[lang].dlNo;return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);msg.textContent=T[lang].dlOk;
+});
+
+/* ============ projects ============ */
+function renderProjects(){
+  $("#projGrid").innerHTML=PROJECTS.map((p,i)=>`<button class="proj rv ${p.ph?"ph":""}" data-p="${i}" aria-haspopup="dialog"><div class="asset ${p.v}" data-asset="${p.id}"><div class="art"></div><span class="tag">${p.ph?(lang==="de"?"Platz für das nächste Projekt":"Room for the next project"):"Projektbild "+p.id}</span></div><div class="meta"><div class="kind">${esc(L(p.kind))}</div><h3>${esc(L(p.title))}</h3><p>${esc(L(p.short))}</p><span class="more">${esc(T[lang].more)} →</span></div></button>`).join("");
+  fillAssets($("#projGrid"));watchRv();
+  $$("#projGrid .proj").forEach(b=>b.addEventListener("click",()=>openProj(+b.dataset.p)));
+}
+const dlg=$("#projDlg");
+function openProj(i){const p=PROJECTS[i];
+  $("#dlgBody").innerHTML=`<div class="asset ${p.v}" data-asset="${p.id}"><div class="art"></div><span class="tag">Higgsfield ${p.id} · 16:10 · Platzhalter</span></div><div class="dbody"><div class="kind mute">${esc(L(p.kind))}</div><h3 id="dlgTitle">${esc(L(p.title))}</h3><p>${esc(L(p.long))}</p><dl><dt>${esc(T[lang].role)}</dt><dd>${esc(L(p.role))}</dd><dt>${esc(T[lang].tools)}</dt><dd>${esc(p.tools)}</dd><dt>${esc(T[lang].when)}</dt><dd>${esc(p.when)}</dd></dl></div>`;
+  fillAssets(dlg);dlg.showModal()}
+$("#dlgX").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+
+/* ============ playground tabs ============ */
+const TABS=[["p-net",{de:"3D-Netz",en:"3D network"}],["p-ai",{de:"KI-Assistent",en:"AI assistant"}],["p-dash",{de:"Dashboard",en:"Dashboard"}],["p-quiz",{de:"Lernmodul",en:"Learning module"}],["p-jar",{de:"Jargon-Übersetzer",en:"Jargon translator"}]];
+let curTab="p-net";
+function renderTabs(){$("#tabs").innerHTML=TABS.map(([id,l])=>`<button role="tab" id="t-${id}" aria-controls="${id}" aria-selected="${id===curTab}" tabindex="${id===curTab?0:-1}">${esc(L(l))}</button>`).join("");
+  $$("#tabs button").forEach((b,i)=>{b.addEventListener("click",()=>selTab(TABS[i][0]));b.addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const n=(i+(e.key==="ArrowRight"?1:-1)+TABS.length)%TABS.length;selTab(TABS[n][0]);$("#t-"+TABS[n][0]).focus()})})}
+function selTab(id){curTab=id;TABS.forEach(([t])=>{document.getElementById(t).hidden=t!==id});renderTabs();if(id==="p-dash")drawLine();if(id==="p-jar"&&!jarDone)pickTerm(0);netActive=id==="p-net"}
+
+/* ============ 3D network ============ */
+let netActive=true;
+{
+  const LBL=["Python","Java","SQL","R","SPSS","Machine Learning","Data Science","Datenbanken","Softwaretechnik","Web-Apps","TYPO3","Microsoft 365","Moodle","Cloud","IT-Sicherheit","DSGVO","bwGPT","KI-Beratung","Help-Desk","ICDL","Workshops","Moderation","Bedarfsanalyse","Unterricht","Deutsch","Sport","Englisch C1","B2B-Vertrieb"];
+  const GROUP=[0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,3,2];
+  const COL=["#8794FF","#FFFFFF","#FF6B5E","#3DDC97"];
+  const N=LBL.length,P=[];
+  for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),th=i*2.39996;P.push([Math.cos(th)*r,y,Math.sin(th)*r])}
+  const E=new Set();P.forEach((a,i)=>{P.map((b,j)=>[j,Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])]).filter(x=>x[0]!==i).sort((p,q)=>p[1]-q[1]).slice(0,3).forEach(([j])=>E.add(i<j?i+"-"+j:j+"-"+i))});
+  const EL=[...E].map(s=>s.split("-").map(Number));
+  const cv=$("#netCanvas"),cx=cv.getContext("2d");let W=0,H=0,ay=.4,ax=-.25,vy=RM?0:.0025,vx=0,drag=null,hov=-1,proj=[];
+  function size(){const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);draw()}
+  function draw(){
+    cx.clearRect(0,0,W,H);const R=Math.min(W,H)*.36,cxm=W/2,cym=H/2,D=3.2;
+    const ca=Math.cos(ay),sa=Math.sin(ay),cb=Math.cos(ax),sb=Math.sin(ax);
+    proj=P.map(p=>{let x=p[0]*ca+p[2]*sa,z=-p[0]*sa+p[2]*ca,y=p[1]*cb-z*sb;z=p[1]*sb+z*cb;const s=D/(D-z);return[cxm+x*R*s,cym+y*R*s,z,s]});
+    const nb=hov>=0?new Set(EL.filter(e=>e.includes(hov)).flat()):null;
+    EL.forEach(([a,b])=>{const A=proj[a],B=proj[b],dz=(A[2]+B[2])/2;const on=nb&&(a===hov||b===hov);cx.strokeStyle=on?"#FF6B5E":"#8794FF";cx.globalAlpha=on?.95:(.12+(dz+1)*.18)*(nb?.4:1);cx.lineWidth=on?2:1;cx.beginPath();cx.moveTo(A[0],A[1]);cx.lineTo(B[0],B[1]);cx.stroke()});
+    const order=proj.map((p,i)=>i).sort((a,b)=>proj[a][2]-proj[b][2]);
+    cx.font="500 13px 'Inter Tight',system-ui,sans-serif";
+    order.forEach(i=>{const p=proj[i],front=(p[2]+1)/2,dim=nb&&!nb.has(i);cx.globalAlpha=dim?.2:.35+front*.65;cx.fillStyle=COL[GROUP[i]];cx.beginPath();cx.arc(p[0],p[1],(i===hov?7:3.2)*p[3],0,7);cx.fill();
+      if(p[2]>-.1||i===hov||(nb&&nb.has(i))){cx.globalAlpha=dim?.15:Math.min(1,.25+front);cx.fillStyle="#E7E9F5";cx.fillText(LBL[i],p[0]+8,p[1]+4)}});
+    cx.globalAlpha=1;
+  }
+  function tick(){if(netActive&&!drag&&vis){ay+=vy;ax+=vx;vx*=.95;if(Math.abs(vy)>.0025&&!RM)vy*=.97;draw()}requestAnimationFrame(tick)}
+  let vis=false;new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(cv);
+  function pick(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let bi=-1,bd=22;proj.forEach((p,i)=>{const d=Math.hypot(p[0]-x,p[1]-y);if(d<bd&&p[2]>-.4){bd=d;bi=i}});return bi}
+  function info(){if(hov<0){$("#netInfo").textContent="";return}const ns=EL.filter(e=>e.includes(hov)).map(e=>LBL[e[0]===hov?e[1]:e[0]]);$("#netInfo").textContent=LBL[hov]+" ↔ "+ns.join(" · ")}
+  cv.style.touchAction="pan-y";
+  cv.addEventListener("pointerdown",e=>{drag={x:e.clientX,y:e.clientY,ay,ax,moved:false};cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener("pointermove",e=>{if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4)drag.moved=true;vy=(e.movementX||0)*.004;ay=drag.ay+dx*.008;ax=Math.max(-1.2,Math.min(1.2,drag.ax+dy*.008));draw()}else{const h=pick(e);if(h!==hov){hov=h;info();draw()}}});
+  cv.addEventListener("pointerup",e=>{if(drag&&!drag.moved){hov=pick(e);info();draw()}drag=null;if(RM)vy=0});
+  cv.addEventListener("pointerleave",()=>{if(!drag){hov=-1;info();draw()}});
+  new ResizeObserver(size).observe(cv);requestAnimationFrame(tick);
+}
+
+/* ============ AI assistant ============ */
+const FACTS=`Tristan Joos, Stuttgart. M.Ed. Informatik (PH Ludwigsburg, 10/2024–03/2026; Schwerpunkte Softwaretechnik, Datenbanken, Data Science; Masterarbeit Note 1,3: Entwicklung und Pilotierung eines Fragebogens zu Lernerfahrungen im digitalen Lernspiel Prosodiya, n=104, explorative Faktorenanalyse, SPSS). M.Ed. Deutsch & Sport (PH Ludwigsburg, 04/2024–03/2026, Gesamtnote 1,2, Masterarbeit 1,0). B.A. Sport & Deutsch (PH Weingarten, 10/2020–03/2024), zuvor Lehramt Deutsch & Geschichte Uni Tübingen. Abitur 2019, Ev. Schulzentrum Michelbach.
+Beruf: 02/2026–11/2026 Lehramtsanwärter Sek I, Seminar Reutlingen: Unterricht Deutsch & Sport Kl. 5–10, Gruppensprecher, Web-App für die Bundesjugendspiele (Erfassung und Auswertung digitalisiert). 04/2025–08/2026 Wiss. Hilfskraft Informatik & MIT, PH Ludwigsburg: ICDL-Seminar für Beschäftigte konzipiert und geleitet (Office, IT-Sicherheit, DSGVO, Data Analytics; 3 Semester à ca. 15 Personen), IT-Help-Desk im Ticketsystem (ca. 30 Anfragen/Woche), Anleitungen & Handbücher (Cloud, Office), KI-Beratung zu bwGPT für Studierende und Lehrende. 09/2025–04/2026 Wiss. Hilfskraft Erziehungswissenschaft: Technik & Moderation der hybriden Ringvorlesung „Städte für morgen“, Websitegestaltung TYPO3. 05/2024–03/2025 Wiss. Hilfskraft Psychologie: Datenanalyse mit R und SPSS (Regressions- und Kausalanalysen). 08/2019–09/2020 Postzusteller Vollzeit, Deutsche Post AG. 2019–2023 Vertrieb & Kundenbetreuung (B2B, Angebote), Uli Joos Baumaschinenhandel.
+Skills: Python, Java, SQL, R, Machine Learning, SPSS; Microsoft 365, Moodle, Cloud, TYPO3; KI-Beratung, Bedarfsanalyse, Workshops, Präsentation & Moderation. Sprachen: Deutsch (Muttersprache), Englisch C1, Französisch B1. Ehrenamt 2024–2026: Übungsleiter Psychomotorik, Deutschkurs für Geflüchtete (MTV 1846 e.V., Jugendwohnheim Ludwigsburg). Kontakt: ${CONFIG.email}, LinkedIn ${CONFIG.linkedin}.`;
+const RULES=[
+[/kontakt|contact|mail|erreich|reach|linkedin/i,{de:`Am besten per E-Mail an ${CONFIG.email} oder über LinkedIn. Tristan lebt in Stuttgart.`,en:`Best by email at ${CONFIG.email} or via LinkedIn. Tristan is based in Stuttgart.`}],
+[/ki|ai\b|bwgpt|gpt|künstlich|artificial|llm/i,{de:"An der PH Ludwigsburg hat Tristan Studierende und Lehrende zu bwGPT beraten. Im Lebenslauf stehen außerdem KI-Beratung und Machine Learning aus dem Studium.",en:"At PH Ludwigsburg Tristan advised students and lecturers on bwGPT. His CV also lists AI advisory and machine learning from his degree."}],
+[/icdl|schul|semin|train|workshop|kurs|course/i,{de:"Tristan hat drei Semester lang ein ICDL-Seminar für Beschäftigte konzipiert und geleitet: Office, IT-Sicherheit, DSGVO und Data Analytics, mit jeweils rund 15 Teilnehmenden.",en:"For three semesters Tristan designed and led an ICDL course for staff: Office, IT security, GDPR and data analytics, with around 15 participants each."}],
+[/help|support|ticket/i,{de:"Im IT-Help-Desk der PH Ludwigsburg hat Tristan rund 30 Anfragen pro Woche im Ticketsystem bearbeitet und Anleitungen zu Cloud und Office geschrieben.",en:"At the PH Ludwigsburg IT help desk Tristan handled around 30 requests per week in the ticket system and wrote guides on cloud and Office."}],
+[/programm|python|java|sql|code|skill|kompetenz|kann er/i,{de:"Im Lebenslauf: Python, Java, SQL, R, Machine Learning und SPSS. Dazu Microsoft 365, Moodle, Cloud-Lösungen und TYPO3.",en:"From the CV: Python, Java, SQL, R, machine learning and SPSS, plus Microsoft 365, Moodle, cloud solutions and TYPO3."}],
+[/studi|master|abschluss|degree|uni|ausbildung|educat|thesis|arbeit/i,{de:"Zwei Master of Education an der PH Ludwigsburg: Informatik (Schwerpunkte Softwaretechnik, Datenbanken, Data Science; Masterarbeit 1,3 zum Lernspiel Prosodiya) und Deutsch & Sport (Gesamtnote 1,2).",en:"Two Master of Education degrees from PH Ludwigsburg: computer science (software engineering, databases, data science; thesis 1.3 on the learning game Prosodiya) and German & sports (overall grade 1.2)."}],
+[/sprach|language|englisch|english|franz|french/i,{de:"Deutsch als Muttersprache, Englisch auf C1-Niveau, Französisch auf B1-Niveau.",en:"German (native), English at C1 level, French at B1 level."}],
+[/erfahr|experience|job|beruf|work|arbeit/i,{de:"Zuletzt Lehramtsanwärter für Deutsch und Sport, davor Hilfskraft an der PH Ludwigsburg in Informatik/MIT (Help-Desk, ICDL-Seminar, bwGPT-Beratung), Erziehungswissenschaft und Psychologie. Früher Vertrieb im B2B-Bereich.",en:"Most recently a trainee teacher for German and sports; before that a research assistant at PH Ludwigsburg in computer science/media-IT (help desk, ICDL course, bwGPT advice), educational science and psychology. Earlier: B2B sales."}],
+[/web|app|projekt|project|bundesjugend/i,{de:"Ein Beispiel ist die Web-App für die Bundesjugendspiele: Ergebnisse werden digital erfasst und ausgewertet. Weitere Projekte stehen im Bereich „Projekte“.",en:"One example is the web app for the school sports day: results are recorded and evaluated digitally. More in the projects section."}]
+];
+const SUGS={de:["Welche Abschlüsse hat Tristan?","Was hat er mit KI gemacht?","Erzähl vom ICDL-Seminar","Welche Programmiersprachen?"],en:["Which degrees does Tristan have?","What has he done with AI?","Tell me about the ICDL course","Which programming languages?"]};
+let sample=null,aiHist=[],aiBusy=false,aiCtl=null;
+function setMode(){const m=$("#aiMode");m.classList.toggle("live",!!sample);m.querySelector("span").textContent=sample?T[lang].aiLive:T[lang].aiOff}
+function addMsg(who,text){const d=document.createElement("div");d.className="msg "+who;d.textContent=text;$("#aiLog").appendChild(d);$("#aiLog").scrollTop=1e6;return d}
+function aiReset(){if(aiCtl)aiCtl.abort();aiHist=[];aiBusy=false;$("#aiLog").innerHTML="";addMsg("a",lang==="de"?"Hallo! Ich beantworte Fragen zu Tristans Werdegang – ausschließlich auf Basis seines Lebenslaufs.":"Hi! I answer questions about Tristan's background – based only on his CV.");
+  $("#aiSugs").innerHTML=SUGS[lang].map(s=>`<button type="button">${esc(s)}</button>`).join("");$$("#aiSugs button").forEach(b=>b.addEventListener("click",()=>ask(b.textContent)))}
+$("#aiReset").addEventListener("click",aiReset);
+function ruleAnswer(q){for(const [re,a] of RULES)if(re.test(q))return a[lang];return lang==="de"?"Dazu steht nichts im Lebenslauf. Frag mich zu Studium, Erfahrung, KI, Schulungen, Skills, Sprachen oder Kontakt.":"The CV doesn't say anything about that. Ask me about education, experience, AI, training, skills, languages or contact."}
+function typeOut(el,text){if(RM){el.textContent=text;return}el.classList.add("typing");let i=0;const step=()=>{i+=Math.max(1,Math.round(text.length/60));el.textContent=text.slice(0,i);$("#aiLog").scrollTop=1e6;if(i<text.length)setTimeout(step,18);else el.classList.remove("typing")};step()}
+async function ask(q){q=q.trim();if(!q||aiBusy)return;aiBusy=true;addMsg("u",q);$("#aiIn").value="";const el=addMsg("a","");
+  if(sample){el.classList.add("typing");aiHist.push({role:"user",content:q});aiCtl=new AbortController();
+    const sys=`Du bist ein Assistent auf der Portfolio-Website von Tristan Joos. Beantworte Fragen ausschließlich auf Grundlage dieser Fakten. Wenn etwas nicht in den Fakten steht, sag ehrlich, dass der Lebenslauf dazu nichts sagt. Erfinde nichts, keine Bewertungen. Antworte in der Sprache der Frage, in höchstens 3 kurzen Sätzen, ohne Markdown, in der dritten Person über Tristan.\nFAKTEN:\n${FACTS}`;
+    const msgs=[{role:"user",content:sys+"\n\nVerstanden?"},{role:"assistant",content:"Verstanden."},...aiHist.slice(-8)];
+    try{const r=await sample(msgs,{signal:aiCtl.signal,cache:false,modelTier:"quick",onText:({text})=>{el.textContent=text;$("#aiLog").scrollTop=1e6}});el.textContent=r.text;aiHist.push({role:"assistant",content:r.text})}
+    catch(e){if(e&&e.code==="not_granted"){sample=null;setMode()}const a=ruleAnswer(q);el.textContent=a;aiHist.push({role:"assistant",content:a})}
+    el.classList.remove("typing")}
+  else{await new Promise(r=>setTimeout(r,350));typeOut(el,ruleAnswer(q))}
+  aiBusy=false}
+$("#aiForm").addEventListener("submit",e=>{e.preventDefault();ask($("#aiIn").value)});
+if(window.claude&&window.claude.use){window.claude.use("sample").then(s=>{if(s){sample=s;setMode()}}).catch(()=>{})}
+
+/* ============ dashboard ============ */
+const CATS=[{k:"acc",de:"Passwort & Konto",en:"Password & account",w:.27},{k:"m365",de:"Microsoft 365",en:"Microsoft 365",w:.22},{k:"moo",de:"Moodle",en:"Moodle",w:.17},{k:"net",de:"WLAN & VPN",en:"Wi-Fi & VPN",w:.13},{k:"ai",de:"KI & bwGPT",en:"AI & bwGPT",w:.11},{k:"prn",de:"Drucken",en:"Printing",w:.10}];
+const WEEKS=26;
+const DATA=(()=>{let s=20251;const rnd=()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  return Array.from({length:WEEKS},(_,w)=>{const peak=w<3?1.55-w*.15:(w>=11&&w<=13?.55:1)*(1+w*.006);const aiGrow=1+w*.06;
+    const o={};CATS.forEach(c=>{const base=30*c.w*peak*(c.k==="ai"?aiGrow*.7:1)*(c.k==="moo"&&(w===8||w===20)?1.6:1);o[c.k]=Math.max(0,Math.round(base*(.75+rnd()*.5)))});
+    o.fcr=.62+rnd()*.18;o.hrs=2+rnd()*5;return o})})();
+let selCat=null;
+function series(){return DATA.map(d=>selCat?d[selCat]:CATS.reduce((a,c)=>a+d[c.k],0))}
+function renderDash(){
+  const tot=series(),sum=tot.reduce((a,b)=>a+b,0),avg=sum/WEEKS,last4=tot.slice(-4).reduce((a,b)=>a+b,0)/4,prev4=tot.slice(-8,-4).reduce((a,b)=>a+b,0)/4;
+  const fcr=DATA.reduce((a,d)=>a+d.fcr,0)/WEEKS,hrs=[...DATA.map(d=>d.hrs)].sort((a,b)=>a-b)[13];
+  const aiS=DATA.slice(0,4).reduce((a,d)=>a+d.ai,0),aiE=DATA.slice(-4).reduce((a,d)=>a+d.ai,0);
+  const nf=(v,dg=0)=>v.toLocaleString(lang==="de"?"de-DE":"en-GB",{maximumFractionDigits:dg,minimumFractionDigits:dg});
+  const ch=last4-prev4;
+  const K=[[lang==="de"?"Anfragen gesamt":"Total requests",nf(sum),lang==="de"?"26 Wochen":"26 weeks"],[lang==="de"?"Ø pro Woche":"Avg. per week",nf(avg,1),(ch>=0?"+":"–")+nf(Math.abs(ch),1)+(lang==="de"?" ggü. Vormonat":" vs. prior month")],
+    [lang==="de"?"Beim 1. Kontakt gelöst":"Solved at first contact",nf(fcr*100)+" %",lang==="de"?"Durchschnitt":"average"],[lang==="de"?"KI-Anfragen":"AI requests",(aiE>=aiS?"+":"–")+nf(Math.abs(aiE/aiS-1)*100)+" %",lang==="de"?"letzte vs. erste 4 Wochen":"last vs. first 4 weeks"]];
+  $("#kpis").innerHTML=K.map(k=>`<div class="kpi"><span>${esc(k[0])}</span><strong>${esc(k[1])}</strong><small>${esc(k[2])}</small></div>`).join("");
+  const byCat=CATS.map(c=>[c,DATA.reduce((a,d)=>a+d[c.k],0)]).sort((a,b)=>b[1]-a[1]);const mx=byCat[0][1];
+  $("#bars").innerHTML=byCat.map(([c,v])=>`<button class="bar" data-k="${c.k}" aria-pressed="${selCat===c.k}"><span><span class="lbl">${esc(c[lang])}</span><span class="trk"><span class="fill" style="width:${(v/mx*100).toFixed(1)}%"></span></span></span><b>${nf(v)}</b></button>`).join("");
+  $$("#bars .bar").forEach(b=>b.addEventListener("click",()=>{selCat=selCat===b.dataset.k?null:b.dataset.k;renderDash()}));
+  $("#lineTitle").textContent=(lang==="de"?"Anfragen pro Woche":"Requests per week")+" · "+(selCat?CATS.find(c=>c.k===selCat)[lang]:(lang==="de"?"alle Themen":"all topics"));
+  drawLine();
+}
+function drawLine(){
+  const s=$("#lineSvg"),W=s.clientWidth,H=s.clientHeight;if(!W)return;const v=series(),mx=Math.max(...v)*1.15||1,pl=34,pr=10,pt=12,pb=26;
+  const X=i=>pl+(W-pl-pr)*i/(WEEKS-1),Y=y=>pt+(H-pt-pb)*(1-y/mx);
+  const st=mx>60?20:mx>24?10:5;const ticks=[];for(let t=0;t<=mx;t+=st)ticks.push(t);
+  const path=v.map((y,i)=>(i?"L":"M")+X(i).toFixed(1)+","+Y(y).toFixed(1)).join("");
+  const area=path+`L${X(WEEKS-1)},${Y(0)}L${X(0)},${Y(0)}Z`;const col=selCat?"#FF6B5E":"#8794FF";
+  const sm=W<520;
+  s.innerHTML=`<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".35"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>`+
+  ticks.map(t=>`<line x1="${pl}" x2="${W-pr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#262C4A"/><text x="${pl-8}" y="${Y(t)+4}" fill="#9298B4" font-size="12" text-anchor="end">${t}</text>`).join("")+
+  [0,5,10,15,20,25].filter(i=>!sm||i%10===0||i===25).map(i=>`<text x="${X(i)}" y="${H-6}" fill="#9298B4" font-size="12" text-anchor="${i===0?"start":i===25?"end":"middle"}">${lang==="de"?"KW ":"Wk "}${i+1}</text>`).join("")+
+  `<path d="${area}" fill="url(#ag)"/><path d="${path}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>`+
+  `<line id="hl" y1="${pt}" y2="${H-pb}" stroke="#fff" stroke-opacity="0"/><circle id="hc" r="5" fill="${col}" stroke="#0A0D1A" stroke-width="2" opacity="0"/>`+
+  (sm?"":`<text x="${X(1)+4}" y="${Y(v[0])-10}" fill="#E7E9F5" font-size="12">${lang==="de"?"Semesterstart":"Term start"}</text>`);
+  s.onpointermove=e=>{const r=s.getBoundingClientRect(),i=Math.max(0,Math.min(WEEKS-1,Math.round((e.clientX-r.left-pl)/(W-pl-pr)*(WEEKS-1))));
+    const hl=s.querySelector("#hl"),hc=s.querySelector("#hc"),tp=$("#tip");hl.setAttribute("x1",X(i));hl.setAttribute("x2",X(i));hl.setAttribute("stroke-opacity",".3");hc.setAttribute("cx",X(i));hc.setAttribute("cy",Y(v[i]));hc.setAttribute("opacity","1");
+    tp.textContent=(lang==="de"?"KW ":"Wk ")+(i+1)+": "+v[i]+(lang==="de"?" Anfragen":" requests");tp.style.left=Math.max(60,Math.min(W-60,X(i)))+"px";tp.style.top=Y(v[i])+"px";tp.style.opacity=1};
+  s.onpointerleave=()=>{$("#tip").style.opacity=0;const hc=s.querySelector("#hc");hc&&hc.setAttribute("opacity","0")};
+}
+new ResizeObserver(drawLine).observe($("#lineFig"));
+
+/* ============ phishing quiz ============ */
+const Q=[
+{p:true,from:"Microsoft 365 Team <security@micros0ft-login.support>",s:{de:"Ihr Konto wird in 24 Stunden gesperrt",en:"Your account will be locked in 24 hours"},
+b:{de:"Sehr geehrter Nutzer, wir haben ungewöhnliche Aktivitäten festgestellt. <mark>Bestätigen Sie innerhalb von 24 Stunden</mark> Ihr Passwort unter <mark>micros0ft-login.support/verify</mark>, sonst wird Ihr Konto gelöscht.",en:"Dear user, we detected unusual activity. <mark>Confirm your password within 24 hours</mark> at <mark>micros0ft-login.support/verify</mark> or your account will be deleted."},
+why:{de:["Zeitdruck und Drohung mit Kontolöschung","Gefälschte Domain: eine Null statt „o“","Unpersönliche Anrede – echte IT kennt Ihren Namen"],en:["Time pressure and threat of deletion","Fake domain: a zero instead of “o”","Generic greeting – real IT knows your name"]}},
+{p:false,from:"Moodle <noreply@moodle.hochschule.example>",s:{de:"Neue Aufgabe im Kurs „Webtechnologien“",en:"New assignment in “Web technologies”"},
+b:{de:"Im Kurs Webtechnologien wurde die Aufgabe „Projekt 2“ veröffentlicht. Abgabe bis Freitag, 23:59 Uhr. Sie finden sie wie gewohnt in Ihrem Moodle-Kurs.",en:"The assignment “Project 2” was published in Web technologies. Due Friday, 11:59 pm. You'll find it in your Moodle course as usual."},
+why:{de:["Erwartete Nachricht aus einem bekannten System","Kein Link, keine Abfrage von Zugangsdaten","Sachlicher Ton ohne künstlichen Druck"],en:["An expected message from a known system","No link, no request for credentials","Neutral tone without artificial urgency"]}},
+{p:true,from:"Paketdienst <info@zustellung-paket-info.com>",s:{de:"Zustellung fehlgeschlagen – Gebühr offen",en:"Delivery failed – fee outstanding"},
+b:{de:"Ihr Paket konnte nicht zugestellt werden. Bitte zahlen Sie die <mark>Zollgebühr von 1,99 €</mark> unter <mark>zustellung-paket-info.com</mark>, um eine neue Zustellung zu veranlassen.",en:"Your parcel could not be delivered. Please pay the <mark>customs fee of €1.99</mark> at <mark>zustellung-paket-info.com</mark> to arrange redelivery."},
+why:{de:["Kleiner Betrag soll Kartendaten abgreifen","Domain gehört keinem echten Paketdienst","Kein Bezug zu einer Sendungsnummer"],en:["A tiny amount to harvest card details","Domain belongs to no real carrier","No reference to a tracking number"]}},
+{p:false,from:"IT-Service <it-service@hochschule.example>",s:{de:"Geplante Wartung am Samstag",en:"Planned maintenance on Saturday"},
+b:{de:"Am Samstag zwischen 8 und 12 Uhr ist das WLAN wegen Wartungsarbeiten eingeschränkt. Sie müssen nichts tun. Bei Fragen erreichen Sie uns über das Ticketsystem.",en:"On Saturday between 8 am and 12 noon Wi-Fi will be limited due to maintenance. No action needed. Questions go through the ticket system."},
+why:{de:["Absender aus der eigenen Organisation","Es wird keine Handlung verlangt","Verweis auf den bekannten Support-Weg"],en:["Sender from your own organisation","No action is requested","Points to the known support channel"]}},
+{p:true,from:"Rektorat <rektorin.privat@mailbox.example>",s:{de:"Kurze Bitte – bin im Meeting",en:"Quick favour – in a meeting"},
+b:{de:"Hallo, ich sitze im Meeting und kann nicht telefonieren. <mark>Kannst du schnell vier Gutscheinkarten kaufen</mark> und mir die Codes schicken? <mark>Bitte vertraulich behandeln.</mark>",en:"Hi, I'm in a meeting and can't call. <mark>Could you quickly buy four gift cards</mark> and send me the codes? <mark>Please keep this confidential.</mark>"},
+why:{de:["Klassischer CEO-Fraud mit Gutscheinkarten","Private Absenderadresse statt Dienstadresse","Bitte um Geheimhaltung verhindert Rückfrage"],en:["Classic CEO fraud with gift cards","Private sender address instead of work address","Request for secrecy prevents double-checking"]}}
+];
+let qi=0,qRes=[];
+function renderQuiz(){
+  $("#qProg").innerHTML=Q.map((_,i)=>`<i class="${qRes[i]===true?"ok":qRes[i]===false?"no":i===qi?"cur":""}"></i>`).join("");
+  const fb=$("#qFb");
+  if(qi>=Q.length){const ok=qRes.filter(Boolean).length;$("#qMail").className="mail";$("#qMail").innerHTML=`<div class="subj">${lang==="de"?"Geschafft!":"Done!"}</div><div>${lang==="de"?`${ok} von ${Q.length} richtig erkannt.`:`${ok} of ${Q.length} identified correctly.`}</div>`;
+    $("#qReal").disabled=$("#qPhish").disabled=true;
+    fb.innerHTML=`<div class="verdict">${ok===Q.length?(lang==="de"?"Sehr gut.":"Excellent."):(lang==="de"?"Gut geübt.":"Good practice.")}</div><p class="mute">${lang==="de"?"Faustregel aus dem Seminar: Zeitdruck, ungewohnte Absender und Bitten um Daten oder Geld sind immer ein Grund, auf einem zweiten Weg nachzufragen.":"Rule of thumb from the course: time pressure, unusual senders and requests for data or money are always a reason to check via a second channel."}</p><button class="btn" id="qAgain">${lang==="de"?"Noch einmal":"Try again"}</button>`;
+    $("#qAgain").addEventListener("click",()=>{qi=0;qRes=[];renderQuiz()});return}
+  const q=Q[qi],answered=qRes[qi]!==undefined;
+  $("#qMail").className="mail"+(answered?" reveal":"");
+  $("#qMail").innerHTML=`<div class="from">${lang==="de"?"Von":"From"}: <b>${esc(q.from)}</b></div><div class="subj">${esc(L(q.s))}</div><div>${L(q.b)}</div>`;
+  $("#qReal").disabled=$("#qPhish").disabled=answered;
+  fb.innerHTML=answered?`<div class="verdict">${qRes[qi]?(lang==="de"?"Richtig.":"Correct."):(lang==="de"?"Nicht ganz.":"Not quite.")} ${q.p?(lang==="de"?"Das ist Phishing.":"This is phishing."):(lang==="de"?"Die Mail ist echt.":"This email is genuine.")}</div><ul>${L(q.why).map(w=>`<li>${esc(w)}</li>`).join("")}</ul><button class="btn" id="qNext">${qi<Q.length-1?(lang==="de"?"Nächste Mail →":"Next email →"):(lang==="de"?"Auswertung →":"Results →")}</button>`
+    :`<div class="verdict">${lang==="de"?`Mail ${qi+1} von ${Q.length}`:`Email ${qi+1} of ${Q.length}`}</div><p class="mute">${lang==="de"?"Lies Absender, Betreff und Text. Würdest du reagieren?":"Read sender, subject and text. Would you respond?"}</p>`;
+  if(answered)$("#qNext").addEventListener("click",()=>{qi++;renderQuiz()});
+}
+const qAns=p=>{if(qRes[qi]!==undefined||qi>=Q.length)return;qRes[qi]=Q[qi].p===p;renderQuiz();$("#qNext")&&$("#qNext").focus()};
+$("#qReal").addEventListener("click",()=>qAns(false));$("#qPhish").addEventListener("click",()=>qAns(true));
+
+/* ============ jargon translator ============ */
+const TERMS=[
+{t:"Zwei-Faktor-Authentifizierung",te:"Two-factor authentication",de:"Ein zweites Schloss: Passwort plus ein Code, meist vom Handy.",en:"A second lock: your password plus a code, usually from your phone."},
+{t:"Cloud-Speicher",te:"Cloud storage",de:"Deine Dateien liegen auf fremden Rechnern – und sind auf allen Geräten gleich.",en:"Your files live on someone else's computers – and look the same on every device."},
+{t:"DSGVO-konform",te:"GDPR-compliant",de:"Persönliche Daten werden nur so genutzt, wie es erlaubt und nötig ist.",en:"Personal data is used only as far as it is allowed and necessary."},
+{t:"Large Language Model",te:"Large language model",de:"Ein Programm, das Text fortsetzt. Es klingt sicher – und kann trotzdem irren.",en:"A program that continues text. It sounds confident – and can still be wrong."},
+{t:"Ticketsystem",te:"Ticket system",de:"Eine gemeinsame To-do-Liste für Anfragen, damit nichts verloren geht.",en:"A shared to-do list for requests, so nothing gets lost."},
+{t:"Phishing",te:"Phishing",de:"Eine gefälschte Nachricht, die dir Zugangsdaten oder Geld entlocken will.",en:"A fake message trying to get your login details or money."}
+];
+let jarDone=false,jarTimer=null,jarSel=0;
+function renderTerms(){$("#terms").innerHTML=TERMS.map((t,i)=>`<button aria-pressed="${i===jarSel}">${esc(lang==="de"?t.t:t.te)}</button>`).join("");$$("#terms button").forEach((b,i)=>b.addEventListener("click",()=>pickTerm(i)));if(jarDone)pickTerm(jarSel,true)}
+function pickTerm(i,instant){jarDone=true;jarSel=i;$$("#terms button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i));const t=TERMS[i];
+  $("#jFrom").textContent=(lang==="de"?"Fachbegriff: ":"Term: ")+(lang==="de"?t.t:t.te);const target=t[lang],el=$("#jTo");clearInterval(jarTimer);
+  if(RM||instant){el.textContent=target;return}
+  const src=(lang==="de"?t.t:t.te).padEnd(target.length," "),chars="abcdefghijklmnopqrstuvwxyzäöü#/<>01";let f=0;const len=target.length,dur=40;
+  jarTimer=setInterval(()=>{f++;let out="";for(let k=0;k<len;k++){const at=(k/len)*dur*.7;if(f>at+8)out+=esc(target[k]);else if(f>at)out+=target[k]===" "?" ":`<span class="g">${chars[(Math.random()*chars.length)|0]}</span>`;else out+=esc(src[k]||" ")}el.innerHTML=out;if(f>dur+10){clearInterval(jarTimer);el.textContent=target}},30)}
+
+/* ============ motion: T1 band + C1 contact ============ */
+function initMotion(){
+  if(RM)return;
+  const loops=[];
+  function mkCanvas(host){const c=document.createElement("canvas");c.className="fxc";c.setAttribute("aria-hidden","true");host.appendChild(c);const x=c.getContext("2d");const fit=()=>{const d=Math.min(2,devicePixelRatio||1);c.width=c.clientWidth*d;c.height=c.clientHeight*d;x.setTransform(d,0,0,d,0,0)};new ResizeObserver(fit).observe(c);fit();return [c,x]}
+  /* T1: paper dissolves into pixels at the red margin line, parallax on scroll */
+  const band=$(".tband");
+  if(band&&band.classList.contains("filled")){
+    const img=band.querySelector("img");img.style.animation="none";img.style.transform="scale(1.12)";img.style.willChange="transform";
+    const [c,x]=mkCanvas(band);const P=[];
+    const onScroll=()=>{const r=band.getBoundingClientRect();const p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));img.style.transform=`scale(1.12) translateX(${((.5-p)*7).toFixed(2)}%)`;band.dataset.p=p};
+    addEventListener("scroll",onScroll,{passive:true});onScroll();
+    loops.push({el:band,step:t=>{const W=c.clientWidth,H=c.clientHeight;x.clearRect(0,0,W,H);const ir=img.getBoundingClientRect(),cr=c.getBoundingClientRect();const lx=ir.left-cr.left+ir.width*.483;
+      for(let k=0;k<3;k++)P.push({x:lx-Math.random()*40,y:Math.random()*H,vx:.4+Math.random()*2.4,vy:(Math.random()-.5)*.4,s:2+Math.random()*5,l:1,b:Math.random()<.75});
+      x.globalCompositeOperation="screen";
+      for(let i=P.length-1;i>=0;i--){const q=P[i];q.x+=q.vx;q.y+=q.vy;q.l-=.006+q.vx*.0016;if(q.l<=0||q.x>W){P.splice(i,1);continue}x.fillStyle=q.b?`rgba(110,140,255,${q.l*.85})`:`rgba(235,240,255,${q.l*.7})`;x.fillRect(q.x,q.y,q.s,q.s)}
+      const a=.35+.3*Math.sin(t/260)*Math.sin(t/610);const g=x.createLinearGradient(lx-22,0,lx+22,0);g.addColorStop(0,"rgba(255,60,40,0)");g.addColorStop(.5,`rgba(255,60,40,${a})`);g.addColorStop(1,"rgba(255,60,40,0)");x.fillStyle=g;x.fillRect(lx-22,0,44,H);x.globalCompositeOperation="source-over"}});
+  }
+  /* C1: plane glides, red sparks follow the trail */
+  const c1=$("#contact .asset.filled");
+  if(c1){const img=c1.querySelector("img");const mov=document.createElement("div");mov.className="mov";c1.insertBefore(mov,img);mov.appendChild(img);
+    const [c,x]=mkCanvas(mov);const S=[];
+    loops.push({el:c1,step:t=>{const W=c.clientWidth,H=c.clientHeight;x.clearRect(0,0,W,H);const tx=W*.47,ty=H*.49;
+      for(let k=0;k<2;k++)S.push({x:tx+(Math.random()-.5)*6,y:ty+(Math.random()-.5)*6,vx:-(1.2+Math.random()*1.6),vy:.55+Math.random()*1.1,r:.8+Math.random()*2.2,l:1});
+      x.globalCompositeOperation="screen";
+      for(let i=S.length-1;i>=0;i--){const q=S[i];q.x+=q.vx;q.y+=q.vy;q.vy+=.008;q.l-=.012;if(q.l<=0){S.splice(i,1);continue}x.fillStyle=`rgba(255,${70+Math.round(q.l*90)},50,${q.l*.8})`;x.beginPath();x.arc(q.x,q.y,q.r*q.l+.4,0,7);x.fill()}
+      const g=x.createRadialGradient(W*.62,H*.36,0,W*.62,H*.36,W*.45);g.addColorStop(0,`rgba(90,110,255,${.12+.08*Math.sin(t/900)})`);g.addColorStop(1,"rgba(36,51,201,0)");x.fillStyle=g;x.fillRect(0,0,W,H);x.globalCompositeOperation="source-over"}});
+  }
+  const vis=new Map();const io=new IntersectionObserver(es=>es.forEach(e=>vis.set(e.target,e.isIntersecting)));loops.forEach(l=>io.observe(l.el));
+  const tick=t=>{loops.forEach(l=>{if(vis.get(l.el))l.step(t)});requestAnimationFrame(tick)};requestAnimationFrame(tick);
+}
+
+/* ============ QR overlay (also opens via #qr) ============ */
+const qrDlg=$("#qrDlg");
+const openQR=()=>{if(!qrDlg.open)qrDlg.showModal()};
+$("#qrBtn").addEventListener("click",openQR);$("#qrOpen").addEventListener("click",openQR);
+$("#qrX").addEventListener("click",()=>qrDlg.close());
+qrDlg.addEventListener("click",e=>{if(e.target===qrDlg)qrDlg.close()});
+qrDlg.addEventListener("close",()=>{if(location.hash==="#qr")history.replaceState(null,"",location.pathname)});
+const qrHash=()=>{if(location.hash==="#qr")openQR()};addEventListener("hashchange",qrHash);
+
+/* ============ init ============ */
+applyLang();aiReset();fillAssets();watchRv();initMotion();qrHash();
+}
+</script>
+</body>
+</html>
